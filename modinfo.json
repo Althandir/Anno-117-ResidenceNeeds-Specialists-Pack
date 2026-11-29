@@ -84,19 +84,19 @@
     },
     "ConsumptionModifier_Common":
     {
-      "default": "10.0"
+      "default": "5.0"
     },
     "ConsumptionModifier_Rare":
     {
-      "default": "15.0"
+      "default": "10.0"
     },
     "ConsumptionModifier_Epic":
     {
-      "default": "20.0"
+      "default": "15.0"
     },
     "ConsumptionModifier_Legendary":
     {
-      "default": "25.0"
+      "default": "15.0"
     },
     "NeedReward_Rare_Religious_Goods":
     {
