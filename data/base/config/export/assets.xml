@@ -58,7 +58,7 @@
 
 <!-- Add to Pools -->
 <Include File="pools/AssetList/AssetListPool.xml" />
-<Include File="pools/RewardPool/AllItems&Specialists.xml" />
+<Include File="pools/RewardPool/AllItemsSpecialists.xml" />
 
 <Include File="pools/RewardPool/Culture-E.xml" />
 <Include File="pools/RewardPool/Culture-L.xml" />
