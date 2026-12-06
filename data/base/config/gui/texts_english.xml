@@ -438,6 +438,17 @@
       <LineId>1600001273</LineId>
     </Text>
 
+    <!-- Specialist NR-Bath-Milk-E -->
+    <!-- Title -->
+    <Text>
+      <Text>NR-Bath-Milk-E, Balneator Lactis</Text>
+      <LineId>1600001272</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Any further Requests?" &#xD;&#xD;(Effect applies to all viable Residences in Range of Bath.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001273</LineId>
+    </Text>
   </ModOp>
 
 </ModOps>
