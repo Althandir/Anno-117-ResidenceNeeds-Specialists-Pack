@@ -425,6 +425,19 @@
       <Text>Bringt albionische Küche nach Latium. &#xD;(Altdolphin-Consumption-Pack)</Text>
       <LineId>1600001210</LineId>
     </Text>
+    
+    <!-- Specialist ND-RoastBeef-R3R4-C -->
+    <!-- Title -->
+    <Text>
+      <Text>NDR-Forum-Horses-E, Parademaster</Text>
+      <LineId>1600001272</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwars... urgh." &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600001273</LineId>
+    </Text>
+
   </ModOp>
 </ModOps>
 
