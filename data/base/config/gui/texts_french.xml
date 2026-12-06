@@ -1,561 +1,451 @@
 <ModOps>
-
+  <ModOp Add="/TextExport/Texts">
     <!-- Specialist NR-Soap-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Valerius Saponius, Master of the Soap</Text>
-            <LineId>1600000044</LineId> <!-- <GUID>1600000044</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>By using soap in big pools of water we can clean so many people at once. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000045</LineId> 
-        </Text>
-        <!-- Boosted Description -->
-        <Text>
-            <Text>"Without a bath, soap is only partly useful." (2x Baths on Island)</Text>
-            <LineId>1600000046</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Valerius Saponius, Master of the Soap</Text>
+      <LineId>1600000044</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>By using soap in big pools of water we can clean so many people at once. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000045</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>"Without a bath, soap is only partly useful." (2x Baths on Island)</Text>
+      <LineId>1600000046</LineId>
+    </Text>
 
     <!-- Specialist AllGoods-Red-E -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Iana Rodericia, Young Environmentalist</Text>
-            <LineId>1600000104</LineId> <!-- <GUID>1600000104</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Rejects decadence and instead demonstrates an ecological lifestyle in harmony with nature.&#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000105</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Iana Rodericia, Young Environmentalist</Text>
+      <LineId>1600000104</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Rejects decadence and instead demonstrates an ecological lifestyle in harmony with nature.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000105</LineId>
+    </Text>
 
     <!-- Specialist NR-Beer-E -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Ulpius, Bacchus Blessed</Text>
-            <LineId>1600000114</LineId> <!-- <GUID>1600000114</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"And the next round goes on me!"&#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000115</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Ulpius, Bacchus Blessed</Text>
+      <LineId>1600000114</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"And the next round goes on me!"&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000115</LineId>
+    </Text>
 
     <!-- Specialist NR-Garum-E -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Sericus Garum, Far Eastern Spicer</Text>
-            <LineId>1600000116</LineId> <!-- <GUID>1600000116</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Adds a particularly salty flavor to everything. Creates a taste of the desert on the tongue.&#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000117</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Sericus Garum, Far Eastern Spicer</Text>
+      <LineId>1600000116</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Adds a particularly salty flavor to everything. Creates a taste of the desert on the tongue.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000117</LineId>
+    </Text>
 
     <!-- Specialist NR-Roast-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Rushed Roaster</Text>
-            <LineId>1600000170</LineId> <!-- <GUID>1600000170</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Cooks the roast very quickly... unfortunately not long enough. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000171</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Rushed Roaster</Text>
+      <LineId>1600000170</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Cooks the roast very quickly... unfortunately not long enough. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000171</LineId>
+    </Text>
 
     <!-- Specialist NR-Toga-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Aspiring Toga Designer</Text>
-            <LineId>1600000182</LineId> <!-- <GUID>1600000182</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Uses the theater stage to present his first toga collection. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000183</LineId> 
-        </Text>
-        </ModOp>
-    </Group>  
-    
+    <!-- Title -->
+    <Text>
+      <Text>Aspiring Toga Designer</Text>
+      <LineId>1600000182</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Uses the theater stage to present his first toga collection. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000183</LineId>
+    </Text>
+
     <!-- Specialist NR-Trouser-E -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Vercatullos, Sweaty Trainer</Text>
-            <LineId>1600000262</LineId> <!-- <GUID>1600000262</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>His training units will make you really sweat. Everyone should bring a extra set of trousers. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000263</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Vercatullos, Sweaty Trainer</Text>
+      <LineId>1600000262</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>His training units will make you really sweat. Everyone should bring a extra set of trousers. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000263</LineId>
+    </Text>
 
     <!-- Specialist NR-Cheese-E -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Cassiocaseos, Culinarius Casei</Text>
-            <LineId>1600000313</LineId> <!-- <GUID>1600000313</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Came up with the idea of melting cheese and combining it with sweet fruit. Some love this experimental cuisine, others hate it and give free rein to their anger. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000314</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Cassiocaseos, Culinarius Casei</Text>
+      <LineId>1600000313</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Came up with the idea of melting cheese and combining it with sweet fruit. Some love this experimental cuisine, others hate it and give free rein to their anger. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000314</LineId>
+    </Text>
 
     <!-- Specialist NR-GoodsCeres-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-            <!-- Title -->
-            <Text>
-                <Text>Sacrifice Collector of Ceres</Text>
-                <LineId>1600000562</LineId> <!-- <GUID>1600000562</GUID> -->
-            </Text>
-            <!-- Description -->
-            <Text>
-                <Text>Collects goods for a sacrifice in the name of Ceres.&#xD;(Altdolphin-Consumption-Pack)</Text>
-                <LineId>1600000563</LineId> 
-            </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Sacrifice Collector of Ceres</Text>
+      <LineId>1600000562</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Collects goods for a sacrifice in the name of Ceres.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000563</LineId>
+    </Text>
 
     <!-- Specialist NR-GoodsCernunnos-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-            <!-- Title -->
-            <Text>
-                <Text>Sacrifice Collector of Cernunnos</Text>
-                <LineId>1600000564</LineId> <!-- <GUID>1600000564</GUID> -->
-            </Text>
-            <!-- Description -->
-            <Text>
-                <Text>Collects goods for a sacrifice in the name of Cernunnos.&#xD;(Altdolphin-Consumption-Pack)</Text>
-                <LineId>1600000565</LineId> 
-            </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Sacrifice Collector of Cernunnos</Text>
+      <LineId>1600000564</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Collects goods for a sacrifice in the name of Cernunnos.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000565</LineId>
+    </Text>
 
     <!-- Specialist NR-GoodsEpona-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-            <!-- Title -->
-            <Text>
-                <Text>Sacrifice Collector of Epona</Text>
-                <LineId>1600000566</LineId> <!-- <GUID>1600000566</GUID> -->
-            </Text>
-            <!-- Description -->
-            <Text>
-                <Text>Collects goods for a sacrifice in the name of Epona.&#xD;(Altdolphin-Consumption-Pack)</Text>
-                <LineId>1600000567</LineId> 
-            </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Sacrifice Collector of Epona</Text>
+      <LineId>1600000566</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Collects goods for a sacrifice in the name of Epona.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000567</LineId>
+    </Text>
 
     <!-- Specialist NR-GoodsMars-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-            <!-- Title -->
-            <Text>
-                <Text>Sacrifice Collector of Mars</Text>
-                <LineId>1600000568</LineId> <!-- <GUID>1600000568</GUID> -->
-            </Text>
-            <!-- Description -->
-            <Text>
-                <Text>Collects goods for a sacrifice in the name of Mars.&#xD;(Altdolphin-Consumption-Pack)</Text>
-                <LineId>1600000569</LineId> 
-            </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Sacrifice Collector of Mars</Text>
+      <LineId>1600000568</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Collects goods for a sacrifice in the name of Mars.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000569</LineId>
+    </Text>
 
     <!-- Specialist NR-GoodsMercury-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-            <!-- Title -->
-            <Text>
-                <Text>Sacrifice Collector of Merkur-Lugus</Text>
-                <LineId>1600000570</LineId> <!-- <GUID>1600000570</GUID> -->
-            </Text>
-            <!-- Description -->
-            <Text>
-                <Text>Collects goods for a sacrifice in the name of Merkur-Lugus.&#xD;(Altdolphin-Consumption-Pack)</Text>
-                <LineId>1600000571</LineId> 
-            </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Sacrifice Collector of Merkur-Lugus</Text>
+      <LineId>1600000570</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Collects goods for a sacrifice in the name of Merkur-Lugus.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000571</LineId>
+    </Text>
 
     <!-- Specialist NR-GoodsMinerva-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-            <!-- Title -->
-            <Text>
-                <Text>Sacrifice Collector of Minerva</Text>
-                <LineId>1600000572</LineId> <!-- <GUID>1600000572</GUID> -->
-            </Text>
-            <!-- Description -->
-            <Text>
-                <Text>Collects goods for a sacrifice in the name of Minerva.&#xD;(Altdolphin-Consumption-Pack)</Text>
-                <LineId>1600000573</LineId> 
-            </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Sacrifice Collector of Minerva</Text>
+      <LineId>1600000572</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Collects goods for a sacrifice in the name of Minerva.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000573</LineId>
+    </Text>
 
     <!-- Specialist NR-GoodsNeptune-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-            <!-- Title -->
-            <Text>
-                <Text>Sacrifice Collector of Neptuns</Text>
-                <LineId>1600000574</LineId> <!-- <GUID>1600000574</GUID> -->
-            </Text>
-            <!-- Description -->
-            <Text>
-                <Text>Collects goods for a sacrifice in the name of Neptun.&#xD;(Altdolphin-Consumption-Pack)</Text>
-                <LineId>1600000575</LineId> 
-            </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Sacrifice Collector of Neptuns</Text>
+      <LineId>1600000574</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Collects goods for a sacrifice in the name of Neptun.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000575</LineId>
+    </Text>
 
     <!-- Specialist NR-OliveOil-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Oily Salesman</Text>
-            <LineId>1600000214</LineId> <!-- <GUID>1600000214</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Frequently slips and ends up in the puddles left by his trail of olive oil. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000215</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Oily Salesman</Text>
+      <LineId>1600000214</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Frequently slips and ends up in the puddles left by his trail of olive oil. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000215</LineId>
+    </Text>
 
     <!-- Specialist NR-BirdTongue-R -->
     <Group>
-    <ModOp Add="/TextExport/Texts">
+      <ModOp Add="/TextExport/Texts">
         <!-- Title -->
         <Text>
-            <Text>Aspic Seasoner</Text>
-            <LineId>1600000327</LineId> <!-- <GUID>1600000327</GUID> -->
+          <Text>Aspic Seasoner</Text>
+          <LineId>1600000327</LineId>
         </Text>
         <!-- Description -->
         <Text>
-            <Text>Tries different spices to make the aspic at least tolerable.&#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000328</LineId> 
+          <Text>Tries different spices to make the aspic at least tolerable.&#xD;(Altdolphin-Consumption-Pack)</Text>
+          <LineId>1600000328</LineId>
         </Text>
-    </ModOp>
+      </ModOp>
     </Group>
 
     <!-- Specialist NR-Necklaces-L -->
     <Group>
-    <ModOp Add="/TextExport/Texts">
+      <ModOp Add="/TextExport/Texts">
         <!-- Title -->
         <Text>
-            <Text>Smeagolus Gollumus, Jewelry Addicted Patrician</Text>
-            <LineId>1600000385</LineId> <!-- <GUID>1600000385</GUID> -->
+          <Text>Smeagolus Gollumus, Jewelry Addicted Patrician</Text>
+          <LineId>1600000385</LineId>
         </Text>
         <!-- Description -->
         <Text>
-            <Text>"My Precious!" &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000386</LineId> 
+          <Text>"My Precious!" &#xD;(Altdolphin-Consumption-Pack)</Text>
+          <LineId>1600000386</LineId>
         </Text>
         <!-- Boosted Hint -->
         <Text>
-            <Text>On the search for an specific Ring. (500 Necklaces in Storage)</Text>
-            <LineId>1600000387</LineId> 
+          <Text>On the search for an specific Ring. (500 Necklaces in Storage)</Text>
+          <LineId>1600000387</LineId>
         </Text>
-    </ModOp>
+      </ModOp>
     </Group>
 
     <!-- Specialist NR-Chariots-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Vipera Severus, Chariot Researcher</Text>
-            <LineId>1600000037</LineId> <!-- <GUID>1600000037</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Chariots as everyday vehicles? Vipera makes it possible!&#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000038</LineId> 
-        </Text>
-        <!-- Boosted Hint -->
-        <Text>
-            <Text>A high income and skilled craftsmen keeps him happy. (5000 Income & 7500 Knowledge on Island)</Text>
-            <LineId>1600000039</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Vipera Severus, Chariot Researcher</Text>
+      <LineId>1600000037</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Chariots as everyday vehicles? Vipera makes it possible!&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000038</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>A high income keeps him happy. (7500 Income on Island)</Text>
+      <LineId>1600000039</LineId>
+    </Text>
 
     <!-- Specialist NR-FineGlass-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Elephas Vitreus</Text>
-            <LineId>1600000160</LineId> <!-- <GUID>1600000160</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"Ahhh... not again! Damn it! I broke the glass again!"&#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000161</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Elephas Vitreus</Text>
+      <LineId>1600000160</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Ahhh... not again! Damn it! I broke the glass again!"&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000161</LineId>
+    </Text>
 
     <!-- Specialist NR-CShieldsSausage-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Romano-Germanic Mercenary</Text>
-            <LineId>1600000141</LineId> <!-- <GUID>1600000141</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>This mercenary is ready to guard a neighborhood. And all he wants in payment is gear and sausages.&#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000142</LineId> 
-        </Text>
-        <!-- Boosted Hint -->
-        <Text>
-            <Text>„Of course I’m holding the smoked sausage triumphantly in the air at every single parade to look ‚down-to-earth‘ for the Germanic auxiliaries. I’m a mercenary, by Jupiter, a man needs a reputation! What d'you think, I’m some kind of ruthless sausage demagogue?!“ &#xD;(500 Sausage in Storage)</Text>
-            <LineId>1600000143</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Marcus Carnivorus, Meataddicted Mercenary</Text>
+      <LineId>1600000141</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>This mercenary is ready to guard a neighborhood. All he wants in payment is gear and meat.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000142</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>"Of course I'm holding the smoked sausage triumphantly in the air at every single parade to look "down-to-earth" for the Germanic auxiliaries. I'm a mercenary by Jupiter, a man needs a reputation! What d'you think, I'm some kind of ruthless sausage demagogue?!" &#xD;(500 Sausage in Storage)</Text>
+      <LineId>1600000143</LineId>
+    </Text>
 
     <!-- Specialist NR-T1Regional-C -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Young Artisan</Text>
-            <LineId>1600000031</LineId> <!-- <GUID>1600000031</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Always repairs stuff to gain experience. Has a weakness for dates. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000032</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Young Artisan</Text>
+      <LineId>1600000031</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Always repairs stuff to gain experience. Has a weakness for dates. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000032</LineId>
+    </Text>
 
     <!-- Specialist NR-Wine-E -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Aemilia, the always packed Wine Merchant</Text>
-            <LineId>1600000695</LineId> <!-- <GUID>1600000695</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>“My wine is more important to me than my children!”&#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000696</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Aemilia, the always packed Wine Merchant</Text>
+      <LineId>1600000695</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>“My wine is more important to me than my children!”&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000696</LineId>
+    </Text>
 
     <!-- Specialist NR-Soap-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Soap Hoarder</Text>
-            <LineId>1600000196</LineId> <!-- <GUID>1600000196</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"Soap is far too precious to use! This lovely scent must never fade!"&#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000197</LineId> 
-        </Text>
-        </ModOp>
-    </Group>  
-    
+    <!-- Title -->
+    <Text>
+      <Text>Soap Hoarder</Text>
+      <LineId>1600000196</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Soap is far too precious to use! This lovely scent must never fade!"&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000197</LineId>
+    </Text>
+
     <!-- Specialist NR-Tunics-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Servius Rusticus, Pragmatic Craftsman</Text>
-            <LineId>1600000500</LineId> <!-- <GUID>1600000500</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"People who dress in togas are weaklings and legalistic nitpickers! You can only fulfill your duties in a simple tunic!" &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000501</LineId> 
-        </Text>
-        <!-- Boosted Hint -->
-        <Text>
-            <Text>He has his tunics mended by the local tailor. (6x Clothiers on Island)</Text>
-            <LineId>1600000502</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Servius Rusticus, Pragmatic Craftsman</Text>
+      <LineId>1600000500</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"People who dress in togas are weaklings and legalistic nitpickers! You can only fulfill your duties in a simple tunic!" &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000501</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>He has his tunics mended by the local tailor. (6x Clothiers on Island)</Text>
+      <LineId>1600000502</LineId>
+    </Text>
 
     <!-- Specialist NR-Wigs-R -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Wig Fixing Specialist</Text>
-            <LineId>1600000158</LineId> <!-- <GUID>1600000158</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"If it doesn't fit, we'll make it fit! This might hurt a little..." &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000159</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Wig Fixing Specialist</Text>
+      <LineId>1600000158</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"If it doesn't fit, we'll make it fit! This might hurt a little..." &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000159</LineId>
+    </Text>
 
     <!-- Specialist NR-SandalsShoes-L -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Iterius Lassus, Pilgrimage Organizer</Text>
-            <LineId>1600000035</LineId> <!-- <GUID>1600000035</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>His pilgrimages are always so long that your sandals practically fall off your feet. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000036</LineId> 
-        </Text>
-        <!-- Boosted Hint -->
-        <Text>
-            <Text>A small religious community is needed. (1500 Belief on Island) </Text>
-            <LineId>1600000004</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Iterius Lassus, Pilgrimage Organizer</Text>
+      <LineId>1600000035</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>His pilgrimages are always so long that your sandals practically fall off your feet. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000036</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>A small religious community is needed. (1500 Belief on Island) </Text>
+      <LineId>1600000004</LineId>
+    </Text>
 
     <!-- Specialist ND-Horses-R3R4-C -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Horse Whisperer</Text>
-            <LineId>1600000264</LineId> <!-- <GUID>1600000264</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"Every household should get a horse." &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600000265</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Horse Whisperer</Text>
+      <LineId>1600000264</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Every household should get a horse." &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600000265</LineId>
+    </Text>
 
     <!-- Specialist ND-Bread-R1-C -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Well-Nourished Baker</Text>
-            <LineId>1600001201</LineId> <!-- <GUID>1600001201</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"A good bread keeps you working." &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600001202</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Well-Nourished Baker</Text>
+      <LineId>1600001201</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"A good bread keeps you working." &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600001202</LineId>
+    </Text>
 
     <!-- Specialist ND-Wigs-R4-C -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Wig Trader</Text>
-            <LineId>1600001203</LineId> <!-- <GUID>1600001203</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"Look how my hair can look now!" &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600001204</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Wig Trader</Text>
+      <LineId>1600001203</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Look how my hair can look now!" &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600001204</LineId>
+    </Text>
 
     <!-- Specialist ND-Loungers-RC3-C -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Ambitious Lounger Trader</Text>
-            <LineId>1600001205</LineId> <!-- <GUID>1600001205</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Reaches out to new customers. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600001206</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Ambitious Lounger Trader</Text>
+      <LineId>1600001205</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Reaches out to new customers. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600001206</LineId>
+    </Text>
 
     <!-- Specialist ND-Necklaces-C3-C -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Jewel-adorned Elder</Text>
-            <LineId>1600001207</LineId> <!-- <GUID>1600001207</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Even in Albion Roman Jewels are seen as luxurious. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600001208</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Jewel-adorned Elder</Text>
+      <LineId>1600001207</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Even in Albion Roman Jewels are seen as luxurious. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600001208</LineId>
+    </Text>
 
     <!-- Specialist ND-RoastBeef-R3R4-C -->
-    <Group>
-        <ModOp Add="/TextExport/Texts">
-        <!-- Title -->
-        <Text>
-            <Text>Albionic Cook</Text>
-            <LineId>1600001209</LineId> <!-- <GUID>1600001209</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Brings albionic cuisine to Latium. &#xD;(Altdolphin-Consumption-Pack)</Text>
-            <LineId>1600001210</LineId> 
-        </Text>
-        </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Albionic Cook</Text>
+      <LineId>1600001209</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Brings albionic cuisine to Latium. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600001210</LineId>
+    </Text>
+
+    <!-- Specialist ND-RoastBeef-R3R4-C -->
+    <!-- Title -->
+    <Text>
+      <Text>NDR-Forum-Horses-E, Parademaster</Text>
+      <LineId>1600001272</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwars... urgh." &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <LineId>1600001273</LineId>
+    </Text>
+
+  </ModOp>
 
 </ModOps>
