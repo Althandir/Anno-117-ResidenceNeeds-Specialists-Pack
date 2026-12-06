@@ -426,7 +426,7 @@
       <LineId>1600001210</LineId>
     </Text>
 
-    <!-- Specialist ND-RoastBeef-R3R4-C -->
+    <!-- Specialist NDR-Forum-Horses-E -->
     <!-- Title -->
     <Text>
       <Text>NDR-Forum-Horses-E, Parademaster</Text>
@@ -434,7 +434,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwars... urgh." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwars... urgh." &#xD;&#xD;(Effect applies to all Equites and Patricians in Range of Forum.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001273</LineId>
     </Text>
 
