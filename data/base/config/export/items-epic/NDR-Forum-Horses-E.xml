@@ -71,6 +71,12 @@
                 </Item>
               </Needs>
             </AdditionalNeedsDemand>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>2075</ProvidedNeedProduct>
+                <AmountInPercent>33</AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
             <NeedProvidedNeedAttributes>
               <ChangeNeedAttributesOf>
                 <Item>
@@ -84,6 +90,12 @@
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Health>
+                <Population>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Population>
                 <Happiness>
                   <AmountOrPercent>
                     <Value>1</Value>
@@ -105,7 +117,7 @@
               </AdditionalNeedAttributes>
             </NeedProvidedNeedAttributes>
           </ResidenceUpgrade>
-
+          <!-- TODO: END of INFO FOR PLAYER -->
           <Buff>
             <SourceCategory>Item</SourceCategory>
           </Buff>
@@ -169,6 +181,12 @@
                 </Item>
               </Needs>
             </AdditionalNeedsDemand>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>2075</ProvidedNeedProduct>
+                <AmountInPercent>25</AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
             <NeedProvidedNeedAttributes>
               <ChangeNeedAttributesOf>
                 <Item>
@@ -182,6 +200,12 @@
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Health>
+                <Population>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Population>
                 <Happiness>
                   <AmountOrPercent>
                     <Value>1</Value>
@@ -212,7 +236,3 @@
   </Group>
 
 </ModOps>
-
-
-
-
