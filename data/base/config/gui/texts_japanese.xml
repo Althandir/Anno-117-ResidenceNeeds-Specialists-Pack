@@ -462,7 +462,7 @@
         </ModOp>
     </Group>
 
-    <!-- Specialist ND-Horses-R3R4-R -->
+    <!-- Specialist ND-Horses-R3R4-C -->
     <Group>
         <ModOp Add="/TextExport/Texts">
         <!-- Title -->
@@ -494,7 +494,7 @@
         </ModOp>
     </Group>
 
-    <!-- Specialist ND-Wigs-R4-R -->
+    <!-- Specialist ND-Wigs-R4-C -->
     <Group>
         <ModOp Add="/TextExport/Texts">
         <!-- Title -->
@@ -510,7 +510,7 @@
         </ModOp>
     </Group>
 
-    <!-- Specialist ND-Loungers-RC3-R -->
+    <!-- Specialist ND-Loungers-RC3-C -->
     <Group>
         <ModOp Add="/TextExport/Texts">
         <!-- Title -->
@@ -526,7 +526,7 @@
         </ModOp>
     </Group>
 
-    <!-- Specialist ND-Necklaces-C3-R -->
+    <!-- Specialist ND-Necklaces-C3-C -->
     <Group>
         <ModOp Add="/TextExport/Texts">
         <!-- Title -->
@@ -542,7 +542,7 @@
         </ModOp>
     </Group>
 
-    <!-- Specialist ND-RoastBeef-R3R4-R -->
+    <!-- Specialist ND-RoastBeef-R3R4-C -->
     <Group>
         <ModOp Add="/TextExport/Texts">
         <!-- Title -->

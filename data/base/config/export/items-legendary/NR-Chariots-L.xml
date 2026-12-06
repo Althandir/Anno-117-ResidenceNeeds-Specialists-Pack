@@ -1,222 +1,192 @@
 <ModOps>
-<!-- Item Definition GUID: 1600000037 - 1600000039 | LineID:1600000036 - 1600000036 -->
-    <Group>
-        <ModOp Type="addNextSibling" GUID="106410">
-        <Asset>
-            <Template>ItemWithBoost</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000037</GUID>
-                    <Name>Specialist NR-Chariots-L</Name>
-                    <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Chariots-L.png</IconFilename>
-                    <InfoDescription>1600000038</InfoDescription>
-                </Standard>
-                <Effect>
-                    <EffectScope>Radius</EffectScope>  
-                    <SourceCategory>Item</SourceCategory>
-                    <Buffs>
-                        <Item>
-                            <GUID>1600000038</GUID>
-                        </Item>
-                    </Buffs>
-                    <Targets> <!-- Targets of Buff -->
-                        <Item>
-                            <GUID>31046</GUID>
-                        </Item>
-                    </Targets>
-                    <HideInGovernorsBar>1</HideInGovernorsBar>
-                </Effect>
-                <Item>
-                    <Niche>Research</Niche>  
-                    <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice> 
-                    <BarkPool>83296</BarkPool> <!-- <GUID>83296</GUID> -->
-                    <Rarity>Legendary</Rarity> 
-                </Item>
-                <Locked>
-                    <DefaultLockedState>0</DefaultLockedState>
-                </Locked>
-                <Text>
-                    <OasisId>1600000037</OasisId>
-                </Text>
+  <!-- Item Definition GUID: 1600000037 - 1600000039 | LineID:1600000036 - 1600000036 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>ItemWithBoost</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000037</GUID>
+            <Name>Specialist NR-Chariots-L</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Chariots-L.png</IconFilename>
+            <InfoDescription>1600000038</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000038</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>31046</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Research</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
+            <BarkPool>83296</BarkPool> <!-- <GUID>83296</GUID> -->
+            <Rarity>Legendary</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600000037</OasisId>
+          </Text>
 
-                <ItemWithBoost>
-                    <BoostCondition>
-                    <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+          <ItemWithBoost>
+            <BoostCondition>
+              <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+              <Values>
+                <PreConditionList>
+                  <!-- Condition 1 - 7500 Income -->
+                  <Condition>
+                    <Template>ConditionNeedAttributeCounter</Template>
                     <Values>
-                        <PreConditionList>
-                        <!-- Condition 1 - 7500 Income -->
-                        <Condition>
-                        <Template>ConditionNeedAttributeCounter</Template>
-                        <Values>
-                            <Condition/>
-                            <ConditionNeedAttributeCounter>
-                            <NeedAttributeType>Money</NeedAttributeType>
-                            <NeedAttributeAmount>7500</NeedAttributeAmount>
-                            </ConditionNeedAttributeCounter>
-                            <ConditionLocationFilter>
+                      <Condition/>
+                      <ConditionNeedAttributeCounter>
+                        <NeedAttributeType>Money</NeedAttributeType>
+                        <NeedAttributeAmount>7500</NeedAttributeAmount>
+                      </ConditionNeedAttributeCounter>
+                      <ConditionLocationFilter>
+                        <LocationFilter>
+                          <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                          <Values>
                             <LocationFilter>
-                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
-                                <Values>
-                                <LocationFilter>
-                                    <ObjectLocations>
+                              <ObjectLocations>
+                                <ObjectFilter>
+                                  <Template>ObjectFilter</Template>
+                                  <Values>
                                     <ObjectFilter>
-                                        <Template>ObjectFilter</Template>
-                                        <Values>
-                                        <ObjectFilter>
-                                            <UseContextObjects>1</UseContextObjects>
-                                        </ObjectFilter>
-                                        </Values>
+                                      <UseContextObjects>1</UseContextObjects>
                                     </ObjectFilter>
-                                    </ObjectLocations>
-                                </LocationFilter>
-                                </Values>
+                                  </Values>
+                                </ObjectFilter>
+                              </ObjectLocations>
                             </LocationFilter>
-                            </ConditionLocationFilter>
-                        </Values>
-                        </Condition>
-                        <!-- Condition 2 - 5000 Knowledge -->
-                        <Condition>
-                        <Template>ConditionNeedAttributeCounter</Template>
-                        <Values>
-                            <Condition/>
-                            <ConditionNeedAttributeCounter>
-                            <NeedAttributeType>Knowledge</NeedAttributeType>
-                            <NeedAttributeAmount>5000</NeedAttributeAmount>
-                            </ConditionNeedAttributeCounter>
-                            <ConditionLocationFilter>
-                            <LocationFilter>
-                                <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
-                                <Values>
-                                <LocationFilter>
-                                    <ObjectLocations>
-                                    <ObjectFilter>
-                                        <Template>ObjectFilter</Template>
-                                        <Values>
-                                        <ObjectFilter>
-                                            <UseContextObjects>1</UseContextObjects>
-                                        </ObjectFilter>
-                                        </Values>
-                                    </ObjectFilter>
-                                    </ObjectLocations>
-                                </LocationFilter>
-                                </Values>
-                            </LocationFilter>
-                            </ConditionLocationFilter>
-                        </Values>
-                        </Condition>
-                        </PreConditionList>
+                          </Values>
+                        </LocationFilter>
+                      </ConditionLocationFilter>
                     </Values>
-                    </BoostCondition>
-                    <BoostBuffs>
-                    <Item>
-                        <GUID>1600000039</GUID>
-                    </Item>
-                    </BoostBuffs>
-                    <BoostHint>1600000039</BoostHint>
-                </ItemWithBoost>
+                  </Condition>
+                </PreConditionList>
+              </Values>
+            </BoostCondition>
+            <BoostBuffs>
+              <Item>
+                <GUID>1600000039</GUID>
+              </Item>
+            </BoostBuffs>
+            <BoostHint>1600000039</BoostHint>
+          </ItemWithBoost>
 
-            </Values>
-        </Asset>
-        </ModOp>
-    </Group>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
 
-    <!-- Buff Definitions-->
-    <Group>
+  <!-- Buff Definitions-->
+  <Group>
     <!-- BuildingBuff Definition -->
     <ModOp Type="addNextSibling" GUID="81445">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                <GUID>1600000038</GUID>
-                <Name>Specialist NR-Chariots-L BuildingBuff</Name>
-                <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Chariots-L.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000037</OasisId>
-                </Text>
-                <Buff>
-                <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <ResidenceUpgrade>
-                    <GoodConsumptionUpgrade>
-                        <Item>
-                            <ProvidedNeedProduct>2163</ProvidedNeedProduct>
-                            <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
-                        </Item>
-                    </GoodConsumptionUpgrade>
-                    <NeedProvidedNeedAttributes>
-                        <ChangeNeedAttributesOf>
-                            <Item>
-                                <ProvidedProduct>2163</ProvidedProduct> <!-- <GUID>2163</GUID> -->
-                            </Item>
-                        </ChangeNeedAttributesOf>
-                        <AdditionalNeedAttributes>
-                            <Prestige>
-                                <AmountOrPercent>
-                                    <Value>2</Value>
-                                    <Percental>0</Percental>
-                                </AmountOrPercent>
-                            </Prestige>
-                            <Knowledge>
-                                <AmountOrPercent>
-                                    <Value>3</Value>
-                                    <Percental>0</Percental>
-                                </AmountOrPercent>
-                            </Knowledge>
-                        </AdditionalNeedAttributes>
-                    </NeedProvidedNeedAttributes>
-                </ResidenceUpgrade>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000038</GUID>
+            <Name>Specialist NR-Chariots-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Chariots-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000037</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>2163</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>2163</ProvidedProduct> <!-- <GUID>2163</GUID> -->
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>2</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+                <Knowledge>
+                  <AmountOrPercent>
+                    <Value>3</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Knowledge>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+        </Values>
+      </Asset>
     </ModOp>
     <!-- Boosted Buff Definition -->
     <ModOp Type="addNextSibling" GUID="81445">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000039</GUID>
-                    <Name>Specialist NR-Chariots-L Boosted BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Chariots-L.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000037</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <ResidenceUpgrade>
-                    <GoodConsumptionUpgrade>
-                        <Item>
-                            <ProvidedNeedProduct>2163</ProvidedNeedProduct>
-                            <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
-                        </Item>
-                    </GoodConsumptionUpgrade>
-                    <NeedProvidedNeedAttributes>
-                        <ChangeNeedAttributesOf>
-                            <Item>
-                                <ProvidedProduct>2163</ProvidedProduct> <!-- <GUID>2163</GUID> -->
-                            </Item>
-                        </ChangeNeedAttributesOf>
-                        <AdditionalNeedAttributes>
-                            <Prestige>
-                                <AmountOrPercent>
-                                    <Value>3</Value>
-                                    <Percental>0</Percental>
-                                </AmountOrPercent>
-                            </Prestige>
-                            <Knowledge>
-                                <AmountOrPercent>
-                                    <Value>4</Value>
-                                    <Percental>0</Percental>
-                                </AmountOrPercent>
-                            </Knowledge>
-                        </AdditionalNeedAttributes>
-                    </NeedProvidedNeedAttributes>
-                </ResidenceUpgrade>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000039</GUID>
+            <Name>Specialist NR-Chariots-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Chariots-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000037</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>2163</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>2163</ProvidedProduct> <!-- <GUID>2163</GUID> -->
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>3</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+                <Knowledge>
+                  <AmountOrPercent>
+                    <Value>4</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Knowledge>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+        </Values>
+      </Asset>
     </ModOp>
 
   </Group>

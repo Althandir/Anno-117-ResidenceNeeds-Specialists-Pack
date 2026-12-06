@@ -3,29 +3,29 @@
 ###
 #INFO: RewardPool GUID order for add is always: "Any","Traders&PirateLatium","Traders&PirateAlbion"
 ### 
--->
-<!-- RewardPool Legendary Traders -->
-<Group>
+  -->
+  <!-- RewardPool Legendary Traders -->
+  <Group>
     <ModOp Type="add" GUID="83451,83463,83467,83471,83479,83475,83483,174424,174401,174409" Path="/Values/RewardPool/ItemsPool">
-    <!-- Legendary -->
-    <Item>
+      <!-- Legendary -->
+      <Item>
         <ItemLink>1600000037</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000141</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000385</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000035</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000500</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000044</ItemLink>
-    </Item>
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 </ModOps>

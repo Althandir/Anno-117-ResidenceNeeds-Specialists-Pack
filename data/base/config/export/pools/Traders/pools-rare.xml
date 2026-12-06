@@ -3,70 +3,54 @@
 ###
 #INFO: RewardPool GUID order for add is always: "Any","Traders&PirateLatium","Traders&PirateAlbion"
 ### 
--->
-<!-- RewardPool Rare Traders -->
-<Group>
+  -->
+  <!-- RewardPool Rare Traders -->
+  <Group>
     <ModOp Type="add" GUID="83449,83461,83465,83469,83477,83473,83481,174422,174399,174407" Path="/Values/RewardPool/ItemsPool">
-    <!-- Rare -->
-    <Item>
+      <!-- Rare -->
+      <Item>
         <ItemLink>1600000562</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000564</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000566</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000568</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000572</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000574</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000170</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000182</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000214</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000570</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000327</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000160</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000158</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000196</ItemLink>
-    </Item>
-    <Item>
-        <ItemLink>1600000264</ItemLink>
-    </Item>
-    <Item>
-        <ItemLink>1600001203</ItemLink>
-    </Item>
-    <Item>
-        <ItemLink>1600001205</ItemLink>
-    </Item>
-    <Item>
-        <ItemLink>1600001207</ItemLink>
-    </Item>
-    <Item>
-        <ItemLink>1600001209</ItemLink>
-    </Item>
-
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>

@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600001209</GUID>
-            <Name>Specialist ND-RoastBeef-R3R4-R</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-RoastBeef-R3R4-R.png</IconFilename>
+            <Name>Specialist ND-RoastBeef-R3R4-C</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-RoastBeef-R3R4-C.png</IconFilename>
             <InfoDescription>1600001210</InfoDescription>
           </Standard>
           <Effect>
@@ -31,9 +31,9 @@
           </Effect>
           <Item>
             <Niche>Economy</Niche>
-            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
-            <BarkPool>0</BarkPool> <!-- <GUID>0</GUID> -->
-            <Rarity>Rare</Rarity>
+            <TradePrice><ModValue Insert="$TradePrice_Common"/></TradePrice>
+            <BarkPool>0</BarkPool> 
+            <Rarity>Common</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -54,8 +54,8 @@
         <Values>
           <Standard>
             <GUID>1600001210</GUID>
-            <Name>Specialist ND-Horses-R3R4-R BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-RoastBeef-R3R4-R.png</IconFilename>
+            <Name>Specialist ND-RoastBeef-R3R4-C BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-RoastBeef-R3R4-C.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001209</OasisId>

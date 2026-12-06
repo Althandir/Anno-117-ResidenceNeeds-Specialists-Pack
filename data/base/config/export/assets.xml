@@ -8,18 +8,17 @@
 <!-- Common Specialists -->
 <Group>
     <Include File="items-common/ND-Bread-R1-C.xml" />
-
+    <Include File="items-common/ND-Horses-R3R4-C.xml" />
+    <Include File="items-common/ND-Loungers-RC3-C.xml" />
+    <Include File="items-common/ND-Necklaces-C3-C.xml" />
+    <Include File="items-common/ND-RoastBeef-R3R4-C.xml" />
+    <Include File="items-common/ND-Wigs-R4-C.xml" />
+    
     <Include File="items-common/NR-T1Regional-C.xml" />
 </Group>
 
 <!-- Rare Specialists -->
 <Group>
-    <Include File="items-rare/ND-Horses-R3R4-R.xml" />
-    <Include File="items-rare/ND-Loungers-RC3-R.xml" />
-    <Include File="items-rare/ND-Necklaces-C3-R.xml" />
-    <Include File="items-rare/ND-RoastBeef-R3R4-R.xml" />
-    <Include File="items-rare/ND-Wigs-R4-R.xml" />
-
     <Include File="items-rare/NR-Roast-R.xml" />
     <Include File="items-rare/NR-Toga-R.xml" />
     <Include File="items-rare/NR-OliveOil-R.xml" />
@@ -39,6 +38,8 @@
 <!-- Epic Specialists -->
 <Group>
     <Include File="items-epic/AllGoods-Red-E.xml" />
+    
+    <Include File="items-epic/NDR-Forum-Horses-E.xml" />
     <Include File="items-epic/NR-Cheese-E.xml" />
     <Include File="items-epic/NR-Trouser-E.xml" />
     <Include File="items-epic/NR-Beer-E.xml" />
@@ -65,6 +66,7 @@
 <Include File="pools/RewardPool/Culture-R.xml" />
 
 <Include File="pools/RewardPool/Diplomacy-R.xml" />
+<Include File="pools/RewardPool/Diplomacy-E.xml" />
 
 <Include File="pools/RewardPool/Economy-C.xml" />
 <Include File="pools/RewardPool/Economy-E.xml" />
