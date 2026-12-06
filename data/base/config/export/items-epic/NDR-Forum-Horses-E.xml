@@ -31,7 +31,7 @@
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
             <BarkPool>0</BarkPool>
             <Rarity>Epic</Rarity>
-            <Origin>DLC03</Origin>
+            <Origin>DLC02</Origin>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -62,6 +62,50 @@
           <BuildingUpgrade>
             <AdditionalFunctionalEffect>1600001274</AdditionalFunctionalEffect>
           </BuildingUpgrade>
+          <!-- TODO: INFO FOR PLAYER -->
+          <ResidenceUpgrade>
+            <AdditionalNeedsDemand>
+              <Needs>
+                <Item>
+                  <Need>174983</Need>
+                </Item>
+              </Needs>
+            </AdditionalNeedsDemand>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>2075</ProvidedProduct>
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Health>
+                  <AmountOrPercent>
+                    <Value>-1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Health>
+                <Happiness>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Happiness>
+                <FireSafety>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </FireSafety>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>2</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+
           <Buff>
             <SourceCategory>Item</SourceCategory>
           </Buff>
@@ -152,7 +196,7 @@
                 </FireSafety>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>3</Value>
+                    <Value>2</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>
@@ -168,6 +212,7 @@
   </Group>
 
 </ModOps>
+
 
 
 

@@ -8,7 +8,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Durch die Verwendung von Seife in großen Wasserbecken können wir viele Menschen gleichzeitig reinigen. &#xD;Hinweis: Die Effekte gelten für jedes Gebäude in Straßenreichweite.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Durch die Verwendung von Seife in großen Wasserbecken können wir viele Menschen gleichzeitig reinigen. &#xD;Hinweis: Die Effekte gelten für jedes Gebäude in Straßenreichweite.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000045</LineId>
     </Text>
     <!-- Boosted Description -->
@@ -25,7 +25,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Lehnt die Dekadenz ab und demonstiert stattdessen einen ökologischen Lebensstils ganz im Sinne der Natur.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Lehnt die Dekadenz ab und demonstiert stattdessen einen ökologischen Lebensstils ganz im Sinne der Natur.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000105</LineId>
     </Text>
 
@@ -37,7 +37,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Und die nächste Runde geht auf mich!"&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"Und die nächste Runde geht auf mich!"&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000115</LineId>
     </Text>
 
@@ -49,7 +49,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Würzt alles besonders salzig und erzeugt dabei einen Hauch von Wüste im Gaumen.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Würzt alles besonders salzig und erzeugt dabei einen Hauch von Wüste im Gaumen.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000117</LineId>
     </Text>
 
@@ -61,7 +61,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Brät den Braten sehr schnell... leider nicht lang genug.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Brät den Braten sehr schnell... leider nicht lang genug.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000171</LineId>
     </Text>
 
@@ -73,7 +73,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Nutzt die Theaterbühne um seine erste Toga-Kollektion vorzustellen.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Nutzt die Theaterbühne um seine erste Toga-Kollektion vorzustellen.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000183</LineId>
     </Text>
 
@@ -85,7 +85,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Bringt die Leute so richtig ins Schwitzen. Jeder sollte ein extra Set an Hosten parat haben. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Bringt die Leute so richtig ins Schwitzen. Jeder sollte ein extra Set an Hosten parat haben. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000263</LineId>
     </Text>
 
@@ -97,7 +97,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Kam auf die Idee den Käse zu schmelzen und mit einer Süßfrucht zu kombinieren. Einige lieben diese experimentelle Küche, andere Hassen es und lassen ihrer Wut freien Lauf. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Kam auf die Idee den Käse zu schmelzen und mit einer Süßfrucht zu kombinieren. Einige lieben diese experimentelle Küche, andere Hassen es und lassen ihrer Wut freien Lauf. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000314</LineId>
     </Text>
 
@@ -109,7 +109,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sammelt Waren für ein Opfer im Namen von Ceres.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Sammelt Waren für ein Opfer im Namen von Ceres.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000563</LineId>
     </Text>
 
@@ -121,7 +121,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sammelt Waren für ein Opfer im Namen von Cernunnos.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Sammelt Waren für ein Opfer im Namen von Cernunnos.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000565</LineId>
     </Text>
 
@@ -133,7 +133,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sammelt Waren für ein Opfer im Namen von Epona.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Sammelt Waren für ein Opfer im Namen von Epona.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000567</LineId>
     </Text>
 
@@ -145,7 +145,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sammelt Waren für ein Opfer im Namen von Mars.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Sammelt Waren für ein Opfer im Namen von Mars.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000569</LineId>
     </Text>
 
@@ -157,7 +157,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sammelt Waren für ein Opfer im Namen von Merkur-Lugus.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Sammelt Waren für ein Opfer im Namen von Merkur-Lugus.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000571</LineId>
     </Text>
 
@@ -169,7 +169,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sammelt Waren für ein Opfer im Namen von Minerva.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Sammelt Waren für ein Opfer im Namen von Minerva.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000573</LineId>
     </Text>
 
@@ -181,7 +181,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Sammelt Waren für ein Opfer im Namen von Neptun.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Sammelt Waren für ein Opfer im Namen von Neptun.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000575</LineId>
     </Text>
 
@@ -193,7 +193,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Rutscht häufig aus und landet in den Pfützen seiner Olivenölspur. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Rutscht häufig aus und landet in den Pfützen seiner Olivenölspur. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000215</LineId>
     </Text>
 
@@ -205,7 +205,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Testet verschiedene Gewürze um das Aspik wenigstens erträglich zu machen.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Testet verschiedene Gewürze um das Aspik wenigstens erträglich zu machen.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000328</LineId>
     </Text>
 
@@ -217,7 +217,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Mein Schatz! Mein Eigen, mein Schatz!" &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"Mein Schatz! Mein Eigen, mein Schatz!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000386</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -234,7 +234,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Streitwägen als Alltagsfahrzeug? Vipera macht es möglich!.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Streitwägen als Alltagsfahrzeug? Vipera macht es möglich!.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000038</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -251,7 +251,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Ahhh... nicht schon wieder! Verdammt! Schon wieder das Glas zerbrochen!"&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"Ahhh... nicht schon wieder! Verdammt! Schon wieder das Glas zerbrochen!"&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000161</LineId>
     </Text>
 
@@ -263,7 +263,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Dieser Söldner ist bereit ein Stadtviertel zu bewachen. Und als Bezahlung nimmt er nur Ausrüstung und Fleisch.&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Dieser Söldner ist bereit ein Stadtviertel zu bewachen. Und als Bezahlung nimmt er nur Ausrüstung und Fleisch.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000142</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -280,7 +280,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Immer am Reparieren von Sachen um Erfahrung zu sammeln. Hat eine Schwäche für leckere Datteln. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Immer am Reparieren von Sachen um Erfahrung zu sammeln. Hat eine Schwäche für leckere Datteln. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000032</LineId>
     </Text>
 
@@ -292,7 +292,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Mein Wein ist mir wichtiger als meine Kinder!"&#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"Mein Wein ist mir wichtiger als meine Kinder!"&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000696</LineId>
     </Text>
 
@@ -304,7 +304,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Seife ist viel zu wertvoll als dass man die benutzt! Dieser liebliche Geruch darf niemals aufhören!" &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"Seife ist viel zu wertvoll als dass man die benutzt! Dieser liebliche Geruch darf niemals aufhören!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000197</LineId>
     </Text>
 
@@ -316,7 +316,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Toga-Träger sind Schwächlinge und Paragraphenreiter! Nur mit einer einfachen Tunika kann man seine Verpflichtungen erfüllen!" &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"Toga-Träger sind Schwächlinge und Paragraphenreiter! Nur mit einer einfachen Tunika kann man seine Verpflichtungen erfüllen!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000501</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -333,7 +333,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Was nicht passt wird passend gemacht! Das könnte jetzt ein bisschen wehtun..." &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"Was nicht passt wird passend gemacht! Das könnte jetzt ein bisschen wehtun..." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000159</LineId>
     </Text>
 
@@ -345,7 +345,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Seine Pilgerwege sind immer so langwierig, dass einem die Sandalen vom Fuß abfallen. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Seine Pilgerwege sind immer so langwierig, dass einem die Sandalen vom Fuß abfallen. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000036</LineId>
     </Text>
     <!-- Boosted Hint -->
@@ -362,7 +362,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Jeder Haushalt sollte ein Pferd haben!" &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"Jeder Haushalt sollte ein Pferd haben!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000265</LineId>
     </Text>
 
@@ -374,7 +374,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Ein gutes Brot hält dich bei der Arbeit." &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"Ein gutes Brot hält dich bei der Arbeit." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001202</LineId>
     </Text>
 
@@ -386,7 +386,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Seht wie man Haar nun aussehen kann!" &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"Seht wie man Haar nun aussehen kann!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001204</LineId>
     </Text>
 
@@ -398,7 +398,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Spricht neue Kunden an. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Spricht neue Kunden an. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001206</LineId>
     </Text>
 
@@ -410,7 +410,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Selbst in Albion werden römische Juwelen als luxuriös angesehen. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Selbst in Albion werden römische Juwelen als luxuriös angesehen. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001208</LineId>
     </Text>
 
@@ -422,10 +422,10 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Bringt albionische Küche nach Latium. &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>Bringt albionische Küche nach Latium. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001210</LineId>
     </Text>
-    
+
     <!-- Specialist ND-RoastBeef-R3R4-C -->
     <!-- Title -->
     <Text>
@@ -434,7 +434,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwars... urgh." &#xD;(Altdolphin-Consumption-Pack)</Text>
+      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwars... urgh." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001273</LineId>
     </Text>
 
