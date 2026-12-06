@@ -198,8 +198,6 @@
     </Text>
 
     <!-- Specialist NR-BirdTongue-R -->
-    <Group>
-      <ModOp Add="/TextExport/Texts">
         <!-- Title -->
         <Text>
           <Text>Aspic Seasoner</Text>
@@ -214,8 +212,6 @@
     </Group>
 
     <!-- Specialist NR-Necklaces-L -->
-    <Group>
-      <ModOp Add="/TextExport/Texts">
         <!-- Title -->
         <Text>
           <Text>Smeagolus Gollumus, Jewelry Addicted Patrician</Text>
