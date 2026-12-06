@@ -96,12 +96,6 @@
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Population>
-                <Happiness>
-                  <AmountOrPercent>
-                    <Value>1</Value>
-                    <Percental>0</Percental>
-                  </AmountOrPercent>
-                </Happiness>
                 <FireSafety>
                   <AmountOrPercent>
                     <Value>1</Value>
@@ -110,7 +104,7 @@
                 </FireSafety>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>2</Value>
+                    <Value>3</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>
@@ -206,12 +200,6 @@
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Population>
-                <Happiness>
-                  <AmountOrPercent>
-                    <Value>1</Value>
-                    <Percental>0</Percental>
-                  </AmountOrPercent>
-                </Happiness>
                 <FireSafety>
                   <AmountOrPercent>
                     <Value>1</Value>
@@ -220,7 +208,7 @@
                 </FireSafety>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>2</Value>
+                    <Value>3</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>
