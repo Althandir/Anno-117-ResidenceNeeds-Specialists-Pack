@@ -198,37 +198,33 @@
     </Text>
 
     <!-- Specialist NR-BirdTongue-R -->
-        <!-- Title -->
-        <Text>
-          <Text>Aspic Seasoner</Text>
-          <LineId>1600000327</LineId>
-        </Text>
-        <!-- Description -->
-        <Text>
-          <Text>Tries different spices to make the aspic at least tolerable.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
-          <LineId>1600000328</LineId>
-        </Text>
-      </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Aspic Seasoner</Text>
+      <LineId>1600000327</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Tries different spices to make the aspic at least tolerable.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600000328</LineId>
+    </Text>
 
     <!-- Specialist NR-Necklaces-L -->
-        <!-- Title -->
-        <Text>
-          <Text>Smeagolus Gollumus, Jewelry Addicted Patrician</Text>
-          <LineId>1600000385</LineId>
-        </Text>
-        <!-- Description -->
-        <Text>
-          <Text>"My Precious!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
-          <LineId>1600000386</LineId>
-        </Text>
-        <!-- Boosted Hint -->
-        <Text>
-          <Text>On the search for an specific Ring. (500 Necklaces in Storage)</Text>
-          <LineId>1600000387</LineId>
-        </Text>
-      </ModOp>
-    </Group>
+    <!-- Title -->
+    <Text>
+      <Text>Smeagolus Gollumus, Jewelry Addicted Patrician</Text>
+      <LineId>1600000385</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"My Precious!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600000386</LineId>
+    </Text>
+    <!-- Boosted Hint -->
+    <Text>
+      <Text>On the search for an specific Ring. (500 Necklaces in Storage)</Text>
+      <LineId>1600000387</LineId>
+    </Text>
 
     <!-- Specialist NR-Chariots-L -->
     <!-- Title -->
@@ -430,7 +426,7 @@
       <LineId>1600001210</LineId>
     </Text>
 
-    <!-- Specialist ND-RoastBeef-R3R4-C -->
+    <!-- Specialist NDR-Forum-Horses-E -->
     <!-- Title -->
     <Text>
       <Text>NDR-Forum-Horses-E, Parademaster</Text>
@@ -438,7 +434,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwars... urgh." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwars... urgh." &#xD;&#xD;(Effect applies to all Equites and Patricians in Range of Forum.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001273</LineId>
     </Text>
 
