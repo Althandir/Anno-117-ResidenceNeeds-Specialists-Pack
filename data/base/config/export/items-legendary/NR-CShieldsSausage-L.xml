@@ -123,12 +123,6 @@
                 </Item>
               </ChangeNeedAttributesOf>
               <AdditionalNeedAttributes>
-                <Money>
-                  <AmountOrPercent>
-                    <Value>-1</Value>
-                    <Percental>0</Percental>
-                  </AmountOrPercent>
-                </Money>
                 <Happiness>
                   <AmountOrPercent>
                     <Value>2</Value>
@@ -137,7 +131,7 @@
                 </Happiness>
                 <FireSafety>
                   <AmountOrPercent>
-                    <Value>4</Value>
+                    <Value>3</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </FireSafety>
@@ -193,15 +187,9 @@
                 </Item>
               </ChangeNeedAttributesOf>
               <AdditionalNeedAttributes>
-                <Money>
-                  <AmountOrPercent>
-                    <Value>-1</Value>
-                    <Percental>0</Percental>
-                  </AmountOrPercent>
-                </Money>
                 <Happiness>
                   <AmountOrPercent>
-                    <Value>4</Value>
+                    <Value>3</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Happiness>
