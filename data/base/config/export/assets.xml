@@ -90,6 +90,7 @@
 <Include File="pools/RewardPool/Nature-R.xml" />
 
 <Include File="pools/RewardPool/Religion-C.xml" />
+<Include File="pools/RewardPool/Religion-E.xml" />
 <Include File="pools/RewardPool/Religion-L.xml" />
 <Include File="pools/RewardPool/Religion-R.xml" />
 

@@ -434,7 +434,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwards... urgh." &#xD;&#xD;(Effect applies to: Equites and Patricians in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwards... urgh." &#xD;&#xD;(Effect applies to: Equites and Patricians in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001273</LineId>
     </Text>
 
@@ -446,7 +446,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Any further milk required?" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Any further milk required?" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001277</LineId>
     </Text>
 
@@ -458,7 +458,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Why is the ink always empty?!" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Why is the ink always empty?!" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001294</LineId>
     </Text>
 
@@ -470,7 +470,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Whats smelling so good here? Ohh I want that too!" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Whats smelling so good here? Ohh I want that too!" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001298</LineId>
     </Text>
 
@@ -482,10 +482,21 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"One Date a day, keeps the medicus away." &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"One Date a day, keeps the medicus away." &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001302</LineId>
     </Text>
 
+    <!-- Specialist NR-Tomb-OilLamps-E -->
+    <!-- Title -->
+    <Text>
+      <Text>NR-Tomb-OilLamps-E, Watcher of the Dead</Text>
+      <LineId>1600001305</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Scares away bad ghosts with his oil lamps. &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001306</LineId>
+    </Text>
   </ModOp>
 
 </ModOps>

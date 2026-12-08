@@ -1,0 +1,208 @@
+<ModOps>
+  <!-- Item Definition GUID:1600001305 - 1600001308 | LineID:1600001305 - 1600001306  -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001305</GUID>
+            <Name>Specialist NR-Tomb-OilLamps-E</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Tomb-OilLamps-E.png</IconFilename>
+            <InfoDescription>1600001306</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001306</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>152068</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Religion</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
+            <BarkPool>0</BarkPool>
+            <Rarity>Epic</Rarity>
+            <Origin>DLC03</Origin>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001305</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- BuildingEffect Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001306</GUID>
+            <Name>Specialist NR-Tomb-OilLamps-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Tomb-OilLamps-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001305</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600001307</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <!-- TODO: INFO FOR PLAYER -->
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>151700</ProvidedNeedProduct>
+                <AmountInPercent>15</AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>151700</ProvidedProduct>
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Belief>
+                  <AmountOrPercent>
+                    <Value>3</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Belief>
+                <FireSafety>
+                  <AmountOrPercent>
+                    <Value>-1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </FireSafety>
+                <Knowledge>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Knowledge>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+          <!-- TODO: END of INFO FOR PLAYER -->
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="135498">
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001307</GUID>
+            <Name>Specialist NR-Tomb-OilLamps-E FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Tomb-OilLamps-E.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001308</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>152041</GUID>
+              </Item>
+              <Item>
+                <GUID>3145</GUID>
+              </Item>
+              <Item>
+                <GUID>3142</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+            <EffectIconCategory>DoublePositive</EffectIconCategory>
+          </Effect>
+          <Text>
+            <OasisId>1600001305</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001308</GUID>
+            <Name>Specialist NR-Tomb-OilLamps-E FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Tomb-OilLamps-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001305</OasisId>
+          </Text>
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>151700</ProvidedNeedProduct>
+                <AmountInPercent>15</AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>151700</ProvidedProduct>
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Belief>
+                  <AmountOrPercent>
+                    <Value>3</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Belief>
+                <FireSafety>
+                  <AmountOrPercent>
+                    <Value>-1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </FireSafety>
+                <Knowledge>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Knowledge>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+</ModOps>
+
+
+
+
+
