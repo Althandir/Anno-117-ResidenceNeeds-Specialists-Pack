@@ -255,7 +255,7 @@
       <LineId>1600000161</LineId>
     </Text>
 
-    <!-- Specialist NR-CShieldsSausage-L -->
+    <!-- Specialist NR-CShieldsMeat-L -->
     <!-- Title -->
     <Text>
       <Text>Marcus Carnivorus, Fleischsüchtiger Söldner</Text>
@@ -434,10 +434,60 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwards... urgh." &#xD;&#xD;(Effect applies to all Equites and Patricians in Range of Forum.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwards... urgh." &#xD;&#xD;(Effekt wirkt auf: Equites und Patrizier in Reichweite des Gebäudes)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001273</LineId>
     </Text>
 
+    <!-- Specialist NR-Bath-Milk-E -->
+    <!-- Title -->
+    <Text>
+      <Text>NR-Bath-Milk-E, Balneator Lactis</Text>
+      <LineId>1600001276</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Darf es noch etwas mehr Milch sein?" &#xD;&#xD;(Effekt wirkt auf: Bewohner, die die entsprechenden Güter verbrauchen in Reichweite des Gebäudes.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001277</LineId>
+    </Text>
+
+    <!-- Specialist NR-LibGram-Copier-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Tintus Leerus, Archivkopierer</Text>
+      <LineId>1600001293</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Warum ist die Tinte immer leer?!" &#xD;&#xD;(Effekt wirkt auf: Bewohner, die die entsprechenden Güter verbrauchen in Reichweite des Gebäudes.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001294</LineId>
+    </Text>
+
+    <!-- Specialist NR-FPitFanum-Perfume-E -->
+    <!-- Title -->
+    <Text>
+      <Text>NR-FPitFanum-Perfume-E, Dame mit dem Heiligen Geruch</Text>
+      <LineId>1600001297</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Was riecht denn hier so gut? Ohhhh das will ich auch!" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001298</LineId>
+    </Text>
+
+    <!-- Specialist NR-MarketForum-Dates-E -->
+    <!-- Title -->
+    <Text>
+      <Text>NR-MarketForum-Dates-E, Dattel Liebhaber</Text>
+      <LineId>1600001301</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Eine Dattel am Tag, hält den Medicus fern." &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001302</LineId>
+    </Text>
+
   </ModOp>
+
 </ModOps>
+
 

@@ -1,119 +1,131 @@
 <ModOps>
-    
-<!-- Add to AssetList -->
-<Group>
+
+  <!-- Add to AssetList -->
+  <Group>
     <ModOp Type="add" GUID="113059" Path="/Values/AssetPool/AssetList">
-    <!-- Common -->
-    <Item>
+      <!-- Common -->
+      <Item>
         <Asset>1600000031</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600001201</Asset>
-    </Item>
-    <!-- Epic -->
-    <Item>
+      </Item>
+      <!-- Epic -->
+      <Item>
         <Asset>1600000104</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000114</Asset>
-    </Item>    
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000116</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000262</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000313</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000695</Asset>
-    </Item>    
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600001272</Asset>
-    </Item> 
+      </Item>
+      <Item>
+        <Asset>1600001276</Asset>
+      </Item>
+      <Item>
+        <Asset>1600001293</Asset>
+      </Item>
+      <Item>
+        <Asset>1600001297</Asset>
+      </Item>
+      <Item>
+        <Asset>1600001301</Asset>
+      </Item>
 
-    <!-- Legendary -->
-    <Item>
+      <!-- Legendary -->
+      <Item>
         <Asset>1600000044</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000037</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000141</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000385</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000035</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000500</Asset>
-    </Item>
+      </Item>
 
-    <!-- Rare -->
-    <Item>
+      <!-- Rare -->
+      <Item>
         <Asset>1600000562</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000564</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000566</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000568</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000572</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000574</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000170</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000182</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000214</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000570</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000327</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000160</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000158</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600000196</Asset>
-    </Item>
+      </Item>
 
-    <Item>
+      <Item>
         <Asset>1600000264</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600001203</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600001205</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600001207</Asset>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <Asset>1600001209</Asset>
-    </Item>
+      </Item>
 
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>

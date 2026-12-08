@@ -255,7 +255,7 @@
       <LineId>1600000161</LineId>
     </Text>
 
-    <!-- Specialist NR-CShieldsSausage-L -->
+    <!-- Specialist NR-CShieldsMeat-L -->
     <!-- Title -->
     <Text>
       <Text>Marcus Carnivorus, Meataddicted Mercenary</Text>
@@ -434,7 +434,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwards... urgh." &#xD;&#xD;(Effect applies to all Equites and Patricians in Range of Forum.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwards... urgh." &#xD;&#xD;(Effect applies to: Equites and Patricians in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001273</LineId>
     </Text>
 
@@ -446,9 +446,46 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Any further Requests?" &#xD;&#xD;(Effect applies to all viable Residences in Range of Bath.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Any further milk required?" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001277</LineId>
     </Text>
+
+    <!-- Specialist NR-LibGram-Copier-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Tintus Emptymus, Archive Copier</Text>
+      <LineId>1600001293</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Why is the ink always empty?!" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001294</LineId>
+    </Text>
+
+    <!-- Specialist NR-FPitFanum-Perfume-E -->
+    <!-- Title -->
+    <Text>
+      <Text>NR-FPitFanum-Perfume-E, Lady with the Holy Smell</Text>
+      <LineId>1600001297</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Whats smelling so good here? Ohh I want that too!" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001298</LineId>
+    </Text>
+
+    <!-- Specialist NR-MarketForum-Dates-E -->
+    <!-- Title -->
+    <Text>
+      <Text>NR-MarketForum-Dates-E, Dates Enjoyer</Text>
+      <LineId>1600001301</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"One Date a day, keeps the medicus away." &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001302</LineId>
+    </Text>
+
   </ModOp>
 
 </ModOps>

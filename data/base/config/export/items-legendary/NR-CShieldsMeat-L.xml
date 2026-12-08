@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600000141</GUID>
-            <Name>Specialist NR-CShieldsSausage-L</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-CShieldsSausage-L.png</IconFilename>
+            <Name>Specialist NR-CShieldsMeat-L</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-CShieldsMeat-L.png</IconFilename>
             <InfoDescription>1600000142</InfoDescription>
           </Standard>
           <Effect>
@@ -86,8 +86,8 @@
         <Values>
           <Standard>
             <GUID>1600000142</GUID>
-            <Name>Specialist NR-CShieldsSausage-L BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-CShieldsSausage-L.png</IconFilename>
+            <Name>Specialist NR-CShieldsMeat-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-CShieldsMeat-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000141</OasisId>
@@ -149,8 +149,8 @@
         <Values>
           <Standard>
             <GUID>1600000143</GUID>
-            <Name>Specialist NR-CShieldsSausage-L Boosted BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-CShieldsSausage-L.png</IconFilename>
+            <Name>Specialist NR-CShieldsMeat-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-CShieldsMeat-L.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600000141</OasisId>

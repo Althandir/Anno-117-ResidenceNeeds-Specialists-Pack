@@ -54,7 +54,7 @@
           <Standard>
             <GUID>1600001273</GUID>
             <Name>Specialist NDR-Forum-Horses-E BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/PublicServices-Pack/NDR-Forum-Horses-E.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NDR-Forum-Horses-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001272</OasisId>
@@ -104,7 +104,7 @@
                 </FireSafety>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>3</Value>
+                    <Value>2</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>
@@ -126,7 +126,7 @@
           <Standard>
             <GUID>1600001274</GUID>
             <Name>Specialist NDR-Forum-Horses-E FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/PublicServices-Pack/NDR-Forum-Horses-E.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NDR-Forum-Horses-E.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>StreetDistance</EffectScope>
@@ -162,7 +162,7 @@
           <Standard>
             <GUID>1600001275</GUID>
             <Name>Specialist NDR-Forum-Horses-E FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/PublicServices-Pack/NDR-Forum-Horses-E.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NDR-Forum-Horses-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001272</OasisId>
@@ -208,7 +208,7 @@
                 </FireSafety>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>3</Value>
+                    <Value>2</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>

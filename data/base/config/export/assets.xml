@@ -40,6 +40,11 @@
     <Include File="items-epic/AllGoods-Red-E.xml" />
     
     <Include File="items-epic/NDR-Forum-Horses-E.xml" />
+    <Include File="items-epic/NR-Bath-Milk-E.xml" />
+    <Include File="items-epic/NR-LibGram-Copier-E.xml" />
+    <Include File="items-epic/NR-FPitFanum-Perfume-E.xml" />
+    <Include File="items-epic/NR-MarketForum-Dates-E.xml" />
+
     <Include File="items-epic/NR-Cheese-E.xml" />
     <Include File="items-epic/NR-Trouser-E.xml" />
     <Include File="items-epic/NR-Beer-E.xml" />
@@ -52,7 +57,7 @@
     <Include File="items-legendary/NR-Tunics-L.xml" />
     <Include File="items-legendary/NR-SandalsShoes-L.xml" />
     <Include File="items-legendary/NR-Necklaces-L.xml" />
-    <Include File="items-legendary/NR-CShieldsSausage-L.xml" />
+    <Include File="items-legendary/NR-CShieldsMeat-L.xml" />
     <Include File="items-legendary/NR-Soap-L.xml" />
     <Include File="items-legendary/NR-Chariots-L.xml" />
 </Group>
@@ -78,6 +83,7 @@
 <Include File="pools/RewardPool/Finance-R.xml" />
 
 <Include File="pools/RewardPool/Military-R.xml" />
+<Include File="pools/RewardPool/Military-E.xml" />
 
 <Include File="pools/RewardPool/Nature-E.xml" />
 <Include File="pools/RewardPool/Nature-L.xml" />
@@ -94,6 +100,5 @@
 <Include File="pools/Traders/pools-rare.xml" />
 <Include File="pools/Traders/pools-epic.xml" />
 <Include File="pools/Traders/pools-legendary.xml" />
-
 
 </ModOps>

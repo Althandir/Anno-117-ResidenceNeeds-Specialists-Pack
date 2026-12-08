@@ -27,7 +27,7 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
-            <Niche>Diplomacy</Niche>
+            <Niche>Finance</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
             <BarkPool>0</BarkPool>
             <Rarity>Epic</Rarity>
@@ -54,7 +54,7 @@
           <Standard>
             <GUID>1600001277</GUID>
             <Name>Specialist NR-Bath-Milk-E BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/PublicServices-Pack/NR-Bath-Milk-E.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Bath-Milk-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001276</OasisId>
@@ -79,7 +79,7 @@
               <AdditionalNeedAttributes>
                 <Money>
                   <AmountOrPercent>
-                    <Value>2</Value>
+                    <Value>1</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Money>
@@ -113,7 +113,7 @@
           <Standard>
             <GUID>1600001278</GUID>
             <Name>Specialist NR-Bath-Milk-E FunctionalEffect</Name>
-            <IconFilename>data/base/graphics/icons/PublicServices-Pack/NR-Bath-Milk-E.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Bath-Milk-E.png</IconFilename>
           </Standard>
           <Effect>
             <EffectScope>StreetDistance</EffectScope>
@@ -149,7 +149,7 @@
           <Standard>
             <GUID>1600001279</GUID>
             <Name>Specialist NR-Bath-Milk-E FunctionalEffect BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/PublicServices-Pack/NR-Bath-Milk-E.png</IconFilename>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Bath-Milk-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001276</OasisId>
@@ -170,7 +170,7 @@
               <AdditionalNeedAttributes>
                 <Money>
                   <AmountOrPercent>
-                    <Value>2</Value>
+                    <Value>1</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Money>

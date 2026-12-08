@@ -1,119 +1,131 @@
 <ModOps>
-<!-- Add to RewardPools -->
-<!-- RewardList All Items & Specialists Items-->
-<Group>
+  <!-- Add to RewardPools -->
+  <!-- RewardList All Items & Specialists Items-->
+  <Group>
     <ModOp Type="add" GUID="43037,82598" Path="/Values/RewardPool/ItemsPool">
-    <!-- Common -->
-    <Item>
+      <!-- Common -->
+      <Item>
         <ItemLink>1600000031</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600001201</ItemLink>
-    </Item>
-    <!-- Epic -->
-    <Item>
+      </Item>
+      <!-- Epic -->
+      <Item>
         <ItemLink>1600000044</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000104</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000114</ItemLink>
-    </Item>    
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000116</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000262</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000313</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000695</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600001272</ItemLink>
-    </Item> 
+      </Item>
+      <Item>
+        <ItemLink>1600001276</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001293</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001297</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001301</ItemLink>
+      </Item>
 
-    <!-- Legendary -->
-    <Item>
+      <!-- Legendary -->
+      <Item>
         <ItemLink>1600000037</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000141</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000385</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000035</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000500</ItemLink>
-    </Item>
+      </Item>
 
-    <!-- Rare -->
-    <Item>
+      <!-- Rare -->
+      <Item>
         <ItemLink>1600000562</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000564</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000566</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000568</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000572</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000574</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000170</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000182</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000214</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000570</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000327</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000160</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000158</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000196</ItemLink>
-    </Item>
+      </Item>
 
-    <Item>
+      <Item>
         <ItemLink>1600000264</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600001203</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600001205</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600001207</ItemLink>
-    </Item>
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600001209</ItemLink>
-    </Item>
+      </Item>
 
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>
