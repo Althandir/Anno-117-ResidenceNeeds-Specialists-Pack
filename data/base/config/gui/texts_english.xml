@@ -429,7 +429,7 @@
     <!-- Specialist NDR-Forum-Horses-E -->
     <!-- Title -->
     <Text>
-      <Text>NDR-Forum-Horses-E, Parademaster</Text>
+      <Text>Horsius Paradicus, Parademaster</Text>
       <LineId>1600001272</LineId>
     </Text>
     <!-- Description -->
@@ -441,7 +441,7 @@
     <!-- Specialist NR-Bath-Milk-E -->
     <!-- Title -->
     <Text>
-      <Text>NR-Bath-Milk-E, Balneator Lactis</Text>
+      <Text>Lactis Primus, Balneator Lactis</Text>
       <LineId>1600001276</LineId>
     </Text>
     <!-- Description -->
@@ -465,7 +465,7 @@
     <!-- Specialist NR-FPitFanum-Perfume-E -->
     <!-- Title -->
     <Text>
-      <Text>NR-FPitFanum-Perfume-E, Lady with the Holy Smell</Text>
+      <Text>Valeria Perfuma, Lady with the Holy Smell</Text>
       <LineId>1600001297</LineId>
     </Text>
     <!-- Description -->
@@ -477,7 +477,7 @@
     <!-- Specialist NR-MarketForum-Dates-E -->
     <!-- Title -->
     <Text>
-      <Text>NR-MarketForum-Dates-E, Dates Enjoyer</Text>
+      <Text>Amalia Sweetica, Dates Enjoyer</Text>
       <LineId>1600001301</LineId>
     </Text>
     <!-- Description -->
@@ -489,14 +489,15 @@
     <!-- Specialist NR-Tomb-OilLamps-E -->
     <!-- Title -->
     <Text>
-      <Text>NR-Tomb-OilLamps-E, Watcher of the Dead</Text>
+      <Text>Anubi, Watcher of the Dead</Text>
       <LineId>1600001305</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Scares away bad ghosts with his oil lamps. &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>Guides the way for the dead with his oil lamps. &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001306</LineId>
     </Text>
+    
   </ModOp>
 
 </ModOps>

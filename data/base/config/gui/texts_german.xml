@@ -470,7 +470,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Was riecht denn hier so gut? Ohhhh das will ich auch!" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Was riecht denn hier so gut? Ohhhh das will ich auch!" &#xD;&#xD;(Effekt wirkt auf: Bewohner, die die entsprechenden Güter verbrauchen in Reichweite des Gebäudes.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001298</LineId>
     </Text>
 
@@ -482,8 +482,20 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Eine Dattel am Tag, hält den Medicus fern." &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Eine Dattel am Tag, hält den Medicus fern." &#xD;&#xD;(Effekt wirkt auf: Bewohner, die die entsprechenden Güter verbrauchen in Reichweite des Gebäudes.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001302</LineId>
+    </Text>
+
+    <!-- Specialist NR-Tomb-OilLamps-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Anubi, Wächter der Toten</Text>
+      <LineId>1600001305</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Erleuchtet den Pfad für die Toten. &#xD;&#xD;(Effekt wirkt auf: Bewohner, die die entsprechenden Güter verbrauchen in Reichweite des Gebäudes.)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001306</LineId>
     </Text>
 
   </ModOp>
