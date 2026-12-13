@@ -19,7 +19,7 @@
 
 <!-- Rare Specialists -->
 <Group>
-    <Include File="items-rare/NR-Roast-R.xml" />
+    <Include File="items-rare/NR-RoastRareMeat-R.xml" />
     <Include File="items-rare/NR-Toga-R.xml" />
     <Include File="items-rare/NR-OliveOil-R.xml" />
     <Include File="items-rare/NR-GoodsCeres-R.xml" />
@@ -49,6 +49,7 @@
     <Include File="items-epic/NR-Trouser-E.xml" />
     <Include File="items-epic/NR-Beer-E.xml" />
     <Include File="items-epic/NR-Garum-E.xml" />
+    <Include File="items-epic/NR-IvCasket-E.xml" />
     <Include File="items-epic/NR-Wine-E.xml" />
 </Group>
 

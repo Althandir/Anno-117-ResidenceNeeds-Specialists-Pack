@@ -53,7 +53,7 @@
       <LineId>1600000117</LineId>
     </Text>
 
-    <!-- Specialist NR-Roast-R -->
+    <!-- Specialist NR-RoastRareMeat-R -->
     <!-- Title -->
     <Text>
       <Text>Rushed Roaster</Text>
@@ -497,7 +497,19 @@
       <Text>Guides the way for the dead with his oil lamps. &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001306</LineId>
     </Text>
-    
+
+    <!-- Specialist NR-IvCasket-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Golden Hardener</Text>
+      <LineId>1600001305</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Put your memories in here and it will survive the heaviest inferno." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001306</LineId>
+    </Text>
+
   </ModOp>
 
 </ModOps>
