@@ -66,6 +66,10 @@
                 <ProvidedNeedProduct>31768</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Rare"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>151692</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Rare"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
             <NeedProvidedNeedAttributes>
               <ChangeNeedAttributesOf>
