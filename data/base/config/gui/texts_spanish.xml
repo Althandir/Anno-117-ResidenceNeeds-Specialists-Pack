@@ -56,12 +56,12 @@
     <!-- Specialist NR-CRoastEMeat-Rush-R -->
     <!-- Title -->
     <Text>
-      <Text>Rushed Roaster</Text>
+      <Text>Rushed Butcher</Text>
       <LineId>1600000170</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Cooks the roast very quickly... unfortunately not long enough. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>Preps the meat very quickly... Why is everyone ill now?. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000171</LineId>
     </Text>
 
@@ -429,15 +429,205 @@
     <!-- Specialist NDR-Forum-Horses-E -->
     <!-- Title -->
     <Text>
-      <Text>NDR-Forum-Horses-E, Parademaster</Text>
+      <Text>Horsius Paradicus, Parademaster</Text>
       <LineId>1600001272</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwards... urgh." &#xD;&#xD;(Effect applies to all Equites and Patricians in Range of Forum.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"I love attending all these great parades! The horses are my favorite! But the smell afterwards... urgh." &#xD;&#xD;(Effect applies to: Equites and Patricians in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001273</LineId>
     </Text>
 
-  </ModOp>
+    <!-- Specialist NR-Bath-Milk-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Lactis Primus, Balneator Lactis</Text>
+      <LineId>1600001276</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Any further milk required?" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001277</LineId>
+    </Text>
 
+    <!-- Specialist NR-LibGram-Copier-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Tintus Emptymus, Archive Copier</Text>
+      <LineId>1600001293</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Why is the ink always empty?!" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001294</LineId>
+    </Text>
+
+    <!-- Specialist NR-FPitFanum-Perfume-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Valeria Perfuma, Lady with the Holy Smell</Text>
+      <LineId>1600001297</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Whats smelling so good here? Ohh I want that too!" &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001298</LineId>
+    </Text>
+
+    <!-- Specialist NR-MarketForum-Dates-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Amalia Sweetica, Dates Enjoyer</Text>
+      <LineId>1600001301</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"One Date a day, keeps the medicus away." &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001302</LineId>
+    </Text>
+
+    <!-- Specialist NR-Tomb-OilLamps-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Anubi, Watcher of the Dead</Text>
+      <LineId>1600001305</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Guides the way for the dead with his oil lamps. &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001306</LineId>
+    </Text>
+
+    <!-- Specialist NR-IvCasket-Fire-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Teti-Safe, Golden Hardener</Text>
+      <LineId>1600001354</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Put your memories in here and it will survive the heaviest inferno." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001355</LineId>
+    </Text>
+
+    <!-- Specialist NR-ScribingSets-Art-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Young Artist</Text>
+      <LineId>1600001372</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Loves to create Art &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001373</LineId>
+    </Text>
+
+    <!-- Specialist NR-Bread-Custodes-Toll-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Portorius, Tollmaster of Bread</Text>
+      <LineId>1600001368</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Every breadcrumb moving through his hands becomes coin for the empire. &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001369</LineId>
+    </Text>
+
+    <!-- Specialist NR-Kollurion-DryMask-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Kollaria Festa, Drymask Creator</Text>
+      <LineId>1600001376</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"My masks are perfect for every noble occasion! ... How to remove them? Well that's another topic..." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001377</LineId>
+    </Text>
+
+    <!-- Specialist NR-ECollar-Personal-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Individual Collartailor</Text>
+      <LineId>1600001374</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Your collar shall represent your deepest personality." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001375</LineId>
+    </Text>
+
+    <!-- Specialist NR-TalisTorgue-Luck-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Infelixius, Worshipper of Luck</Text>
+      <LineId>1600001378</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Always carry this talisman around. It will grant you luck." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001379</LineId>
+    </Text>
+
+    <!-- Specialist NR-Kayk-Tasty-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Keka-en-set, Tasty Kayk Baker</Text>
+      <LineId>1600001380</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Experiments with many different fresh seasons for his Kayks &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001381</LineId>
+    </Text>
+
+    <!-- Specialist NR-BLotusTee-Hot-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Lotian, Experienced Tee Brewer</Text>
+      <LineId>1600001382</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Knows how to heat the tea without burning down a city &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001383</LineId>
+    </Text>
+
+    <!-- Specialist NR-Kalasiris-Faith-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Personal Dresser of the Chanters</Text>
+      <LineId>1600001384</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Perfectly equips the chanters &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001385</LineId>
+    </Text>
+
+    <!-- Specialist NR-Shenti-Cleaner-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Da-Shentu, Cleaner of the Shenti</Text>
+      <LineId>1600001386</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Here. As good as new." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001387</LineId>
+    </Text>   
+
+    <!-- Specialist NR-DHorns-BadHear-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Near-Deaf Celt</Text>
+      <LineId>1600001388</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"What?! What'd you said?! GET ME MY HEARINGHORN! I DON'T UNDERSTAND YOU!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001389</LineId>
+    </Text> 
+  </ModOp>
 </ModOps>
