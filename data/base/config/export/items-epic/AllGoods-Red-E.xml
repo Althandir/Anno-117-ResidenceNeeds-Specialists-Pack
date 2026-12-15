@@ -1,71 +1,71 @@
 <ModOps>
-<!-- Item Definition GUID:1600000104 - 1600000105 | LineID:1600000104 - 1600000105 -->
-    <Group>
-        <ModOp Type="addNextSibling" GUID="106410">
-        <Asset>
-            <Template>Item</Template>
-            <Values>
-            <Standard>
-                <GUID>1600000104</GUID>
-                <Name>Specialist AllGoods-Red-E</Name>
-                <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/AllGoods-Red-E.png</IconFilename>
-                <InfoDescription>1600000105</InfoDescription>
-            </Standard>
-            <Effect>
-                <EffectScope>Radius</EffectScope>  
-                <SourceCategory>Item</SourceCategory>
-                <Buffs>
-                    <Item>
-                        <GUID>1600000105</GUID>
-                    </Item>
-                </Buffs>
-                <Targets> <!-- Targets of Buff -->
-                    <Item>
-                        <GUID>31046</GUID>
-                    </Item>
-                </Targets>
-                <HideInGovernorsBar>1</HideInGovernorsBar>
-            </Effect>
-            <Item>
-                <Niche>Agriculture</Niche>
-                <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice> 
-                <BarkPool>83352</BarkPool> <!-- <GUID>83352</GUID> -->
-                <Rarity>Epic</Rarity> 
-            </Item>
-            <Locked>
-                <DefaultLockedState>0</DefaultLockedState>
-            </Locked>
-            <Text>
-                <OasisId>1600000104</OasisId>
-            </Text>
-            </Values>
-        </Asset>
-        </ModOp>
-    </Group>
+  <!-- Item Definition GUID:1600000104 - 1600000105 | LineID:1600000104 - 1600000105 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000104</GUID>
+            <Name>Specialist AllGoods-Red-E</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/AllGoods-Red-E.png</IconFilename>
+            <InfoDescription>1600000105</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000105</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>31046</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Agriculture</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
+            <BarkPool>83352</BarkPool> <!-- <GUID>83352</GUID> -->
+            <Rarity>Epic</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600000104</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
 
   <!-- Buff Definitions-->
   <Group>
     <!-- BuildingEffect Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000105</GUID>
-                    <Name>Specialist AllGoods-Red-E BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/AllGoods-Red-E.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000104</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <ResidenceUpgrade>
-                  <ConsumptionModifierInPercent>-7</ConsumptionModifierInPercent>
-                </ResidenceUpgrade>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000105</GUID>
+            <Name>Specialist AllGoods-Red-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/AllGoods-Red-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000104</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade>
+            <ConsumptionModifierInPercent>-7</ConsumptionModifierInPercent>
+          </ResidenceUpgrade>
+        </Values>
+      </Asset>
     </ModOp>
 
   </Group>

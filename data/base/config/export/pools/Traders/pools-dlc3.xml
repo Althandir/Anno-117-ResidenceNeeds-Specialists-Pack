@@ -1,0 +1,120 @@
+<ModOps>
+<!-- 
+###
+#   Contains Specialists for DLC3 Regional Traders & Raider
+### 
+  -->
+  <!-- RewardPool DLC3 Traders & Raiders | Order is Heron, Valeria, Raider -->
+  <!-- RewardPool Common -->
+  <ModOp Type="add" GUID="174421,174398,174406" Path="/Values/RewardPool/ItemsPool">
+    <Item>
+      <ItemLink>1600000031</ItemLink>
+    </Item>
+  </ModOp>
+
+  <!-- RewardPool Rare -->
+  <ModOp Type="add" GUID="174422,174399,174407" Path="/Values/RewardPool/ItemsPool">
+    <Item>
+      <ItemLink>1600000158</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000196</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000160</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000214</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000327</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000170</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001372</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001374</ItemLink>
+    </Item>
+  </ModOp>
+
+  <!-- RewardPool Epic -->
+  <ModOp Type="add" GUID="174423,174400,174408" Path="/Values/RewardPool/ItemsPool">
+    <Item>
+      <ItemLink>1600000104</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000114</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000116</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000262</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000313</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000695</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001276</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001297</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001301</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001305</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001354</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001293</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001368</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001376</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001378</ItemLink>
+    </Item>
+  </ModOp>
+
+  <!-- RewardPool Legendary -->
+  <ModOp Type="add" GUID="174424,174401,174409" Path="/Values/RewardPool/ItemsPool">
+    <Item>
+      <ItemLink>1600000141</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000385</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000035</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000500</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000044</ItemLink>
+    </Item>
+  </ModOp>
+
+</ModOps>
+
+
+
+
+
+
+
+
+

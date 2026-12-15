@@ -10,6 +10,22 @@
       <Item>
         <ItemLink>1600001201</ItemLink>
       </Item>
+      <Item>
+        <ItemLink>1600000264</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001203</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001205</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001207</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001209</ItemLink>
+      </Item>
+
       <!-- Epic -->
       <Item>
         <ItemLink>1600000044</ItemLink>
@@ -52,6 +68,9 @@
       </Item>
       <Item>
         <ItemLink>1600001354</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001368</ItemLink>
       </Item>
       <!-- Legendary -->
       <Item>
@@ -115,22 +134,20 @@
       </Item>
 
       <Item>
-        <ItemLink>1600000264</ItemLink>
+        <ItemLink>1600001372</ItemLink>
       </Item>
       <Item>
-        <ItemLink>1600001203</ItemLink>
+        <ItemLink>1600001374</ItemLink>
       </Item>
       <Item>
-        <ItemLink>1600001205</ItemLink>
+        <ItemLink>1600001376</ItemLink>
       </Item>
       <Item>
-        <ItemLink>1600001207</ItemLink>
+        <ItemLink>1600001378</ItemLink>
       </Item>
-      <Item>
-        <ItemLink>1600001209</ItemLink>
-      </Item>
-
     </ModOp>
   </Group>
 
 </ModOps>
+
+

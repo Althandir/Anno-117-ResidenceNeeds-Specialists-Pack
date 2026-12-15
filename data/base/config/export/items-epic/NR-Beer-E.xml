@@ -1,103 +1,103 @@
 <ModOps>
-<!-- Item Definition GUID:1600000114 - 1600000115 | LineID:1600000114 - 1600000115 -->
-    <Group>
-        <ModOp Type="addNextSibling" GUID="106410">
-        <Asset>
-            <Template>Item</Template>
-            <Values>
-            <Standard>
-                <GUID>1600000114</GUID>
-                <Name>Specialist NR-Beer-E</Name>
-                <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Beer-E.png</IconFilename>
-                <InfoDescription>1600000115</InfoDescription>
-            </Standard>
-            <Effect>
-                <EffectScope>Radius</EffectScope>  
-                <SourceCategory>Item</SourceCategory>
-                <Buffs>
-                    <Item>
-                        <GUID>1600000115</GUID>
-                    </Item>
-                </Buffs>
-                <Targets> <!-- Targets of Buff -->
-                    <Item>
-                        <GUID>31046</GUID>
-                    </Item>
-                </Targets>
-                <HideInGovernorsBar>1</HideInGovernorsBar>
-            </Effect>
-            <Item>
-                <Niche>Culture</Niche>
-                <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice> 
-                <BarkPool>83304</BarkPool> <!-- <GUID>83304</GUID> -->
-                <Rarity>Epic</Rarity> 
-            </Item>
-            <Locked>
-                <DefaultLockedState>0</DefaultLockedState>
-            </Locked>
-            <Text>
-                <OasisId>1600000114</OasisId>
-            </Text>
-            </Values>
-        </Asset>
-        </ModOp>
-    </Group>
+  <!-- Item Definition GUID:1600000114 - 1600000115 | LineID:1600000114 - 1600000115 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000114</GUID>
+            <Name>Specialist NR-Beer-E</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Beer-E.png</IconFilename>
+            <InfoDescription>1600000115</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000115</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>31046</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Culture</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
+            <BarkPool>83304</BarkPool> <!-- <GUID>83304</GUID> -->
+            <Rarity>Epic</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600000114</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
 
   <!-- Buff Definitions-->
   <Group>
     <!-- BuildingEffect Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000115</GUID>
-                    <Name>Specialist NR-Beer-E BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Beer-E.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000114</OasisId>
-                </Text>
-                <Buff>
-                    <SourceCategory>Item</SourceCategory>
-                </Buff>
-                <ResidenceUpgrade>
-                    <GoodConsumptionUpgrade>
-                        <Item>
-                            <ProvidedNeedProduct>2154</ProvidedNeedProduct>
-                            <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
-                        </Item>
-                    </GoodConsumptionUpgrade>
-                    <NeedProvidedNeedAttributes>
-                        <ChangeNeedAttributesOf>
-                        <Item>
-                            <ProvidedProduct>2154</ProvidedProduct> <!-- <GUID>2154</GUID> -->
-                        </Item>
-                        </ChangeNeedAttributesOf>
-                        <AdditionalNeedAttributes>
-                            <Money>
-                                <AmountOrPercent>
-                                <Value>2</Value>
-                                <Percental>0</Percental>
-                                </AmountOrPercent>
-                            </Money>
-                            <Happiness>
-                                <AmountOrPercent>
-                                <Value>3</Value>
-                                <Percental>0</Percental>
-                                </AmountOrPercent>
-                            </Happiness>
-                            <Health>
-                                <AmountOrPercent>
-                                <Value>-1</Value>
-                                <Percental>0</Percental>
-                                </AmountOrPercent>
-                            </Health>
-                        </AdditionalNeedAttributes>
-                    </NeedProvidedNeedAttributes>
-                </ResidenceUpgrade>
-            </Values>
-        </Asset>
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000115</GUID>
+            <Name>Specialist NR-Beer-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Beer-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000114</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>2154</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>2154</ProvidedProduct> <!-- <GUID>2154</GUID> -->
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Money>
+                  <AmountOrPercent>
+                    <Value>2</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Money>
+                <Happiness>
+                  <AmountOrPercent>
+                    <Value>3</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Happiness>
+                <Health>
+                  <AmountOrPercent>
+                    <Value>-1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Health>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+        </Values>
+      </Asset>
     </ModOp>
 
   </Group>

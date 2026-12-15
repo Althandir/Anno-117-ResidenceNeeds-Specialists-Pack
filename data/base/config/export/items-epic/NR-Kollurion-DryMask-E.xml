@@ -1,22 +1,22 @@
 <ModOps>
-  <!-- Item Definition GUID:1600001354 - 1600001355 | LineID:1600001354 - 1600001355 -->
+  <!-- Item Definition GUID:1600001376 - 1600001377 | LineID:1600001376 - 1600001377 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>Item</Template>
         <Values>
           <Standard>
-            <GUID>1600001354</GUID>
-            <Name>Specialist NR-IvCasket-E</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-IvCasket-E.png</IconFilename>
-            <InfoDescription>1600001355</InfoDescription>
+            <GUID>1600001376</GUID>
+            <Name>Specialist NR-Kollurion-DryMask-E</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Kollurion-DryMask-E.png</IconFilename>
+            <InfoDescription>1600001377</InfoDescription>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600001355</GUID>
+                <GUID>1600001377</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
@@ -27,7 +27,7 @@
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
-            <Niche>Military</Niche>
+            <Niche>Diplomacy</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
             <BarkPool>0</BarkPool> 
             <Rarity>Epic</Rarity>
@@ -37,7 +37,7 @@
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600001354</OasisId>
+            <OasisId>1600001376</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -52,12 +52,12 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600001355</GUID>
-            <Name>Specialist NR-IvCasket-E BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-IvCasket-E.png</IconFilename>
+            <GUID>1600001377</GUID>
+            <Name>Specialist NR-Kollurion-DryMask-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Kollurion-DryMask-E.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600001354</OasisId>
+            <OasisId>1600001376</OasisId>
           </Text>
           <Buff>
             <SourceCategory>Item</SourceCategory>
@@ -65,26 +65,32 @@
           <ResidenceUpgrade>
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>151703</ProvidedNeedProduct>
+                <ProvidedNeedProduct>151694</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
             <NeedProvidedNeedAttributes>
               <ChangeNeedAttributesOf>
                 <Item>
-                  <ProvidedProduct>151703</ProvidedProduct>
+                  <ProvidedProduct>151694</ProvidedProduct>
                 </Item>
               </ChangeNeedAttributesOf>
               <AdditionalNeedAttributes>
-                <FireSafety>
+                <Health>
+                  <AmountOrPercent>
+                    <Value>-2</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Health>
+                <Belief>
                   <AmountOrPercent>
                     <Value>3</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
-                </FireSafety>
+                </Belief>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>1</Value>
+                    <Value>3</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>

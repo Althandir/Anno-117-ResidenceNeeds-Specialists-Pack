@@ -83,12 +83,6 @@
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Belief>
-                <FireSafety>
-                  <AmountOrPercent>
-                    <Value>-1</Value>
-                    <Percental>0</Percental>
-                  </AmountOrPercent>
-                </FireSafety>
                 <Knowledge>
                   <AmountOrPercent>
                     <Value>1</Value>
@@ -177,12 +171,6 @@
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Belief>
-                <FireSafety>
-                  <AmountOrPercent>
-                    <Value>-1</Value>
-                    <Percental>0</Percental>
-                  </AmountOrPercent>
-                </FireSafety>
                 <Knowledge>
                   <AmountOrPercent>
                     <Value>1</Value>
