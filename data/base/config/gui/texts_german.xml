@@ -498,8 +498,19 @@
       <LineId>1600001306</LineId>
     </Text>
 
-  </ModOp>
+    <!-- Specialist NR-IvCasket-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Teti-Safe, Goldener Härtner</Text>
+      <LineId>1600001305</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Bewahre deine Erinnerungen hier auf und sie werden selbst das heftigste Inferno überstehen." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001306</LineId>
+    </Text>
 
+  </ModOp>
 </ModOps>
 
 
