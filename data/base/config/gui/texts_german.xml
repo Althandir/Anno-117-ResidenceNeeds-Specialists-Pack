@@ -542,7 +542,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"My masks are perfect for every noble occasion! ... How to remove them? Well that's another topic..." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Meine Masken sind perfekt für jeden noblen Anlass! ... Wie man diese entfernt? Nun... DAS ist ein anderes Thema..." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001377</LineId>
     </Text>
 
@@ -554,7 +554,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Your Collar shall represent your deepest personality." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Dein Halsreif sollte auch deine Persönlichkeit wiederspiegeln." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001375</LineId>
     </Text>
 
@@ -566,7 +566,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Always carry this talisman around. It will grant you luck." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Trage immer diesen Talisman bei dir. Er bringt dir Glück." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001379</LineId>
     </Text>
 
@@ -578,7 +578,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Experiments with many different fresh seasons for her Kayks &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>Experimentiert mit verschiedenen Gewürzen für seine Kayks &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001381</LineId>
     </Text>
 
@@ -590,9 +590,22 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Knows how to heat the tea without burning down a city &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>Weiß wie man den Tee erhitzt ohne eine Stadt niederzubrennen &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001383</LineId>
     </Text>
+
+    <!-- Specialist NR-Kalasiris-Faith-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Näher der Priesterinnen</Text>
+      <LineId>1600001384</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Stattet die Priesterinnen perfekt aus &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001383</LineId>
+    </Text>
+
 
   </ModOp>
 </ModOps>

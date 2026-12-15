@@ -594,6 +594,17 @@
       <LineId>1600001383</LineId>
     </Text>
 
+    <!-- Specialist NR-Kalasiris-Faith-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Dresser of the priestesses</Text>
+      <LineId>1600001384</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Perfectly equips the priestesses &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001383</LineId>
+    </Text>
   </ModOp>
 </ModOps>
 

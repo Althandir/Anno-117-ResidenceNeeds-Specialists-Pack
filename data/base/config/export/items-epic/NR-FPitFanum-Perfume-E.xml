@@ -82,7 +82,7 @@
               <AdditionalNeedAttributes>
                 <Belief>
                   <AmountOrPercent>
-                    <Value>1</Value>
+                    <Value>2</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Belief>
@@ -167,7 +167,7 @@
               <AdditionalNeedAttributes>
                 <Belief>
                   <AmountOrPercent>
-                    <Value>1</Value>
+                    <Value>2</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Belief>
