@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600001378</GUID>
-            <Name>Specialist NR-Talisman-Luck-E</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Talisman-Luck-E.png</IconFilename>
+            <Name>Specialist NR-TalisTorgue-Luck-E</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-TalisTorgue-Luck-E.png</IconFilename>
             <InfoDescription>1600001379</InfoDescription>
           </Standard>
           <Effect>
@@ -29,9 +29,8 @@
           <Item>
             <Niche>Diplomacy</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>0</BarkPool> 
+            <BarkPool>0</BarkPool>
             <Rarity>Epic</Rarity>
-            <Origin>DLC03</Origin>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
@@ -53,8 +52,8 @@
         <Values>
           <Standard>
             <GUID>1600001379</GUID>
-            <Name>Specialist NR-Talisman-Luck-E BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Talisman-Luck-E.png</IconFilename>
+            <Name>Specialist NR-TalisTorgue-Luck-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-TalisTorgue-Luck-E.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001378</OasisId>
@@ -68,11 +67,18 @@
                 <ProvidedNeedProduct>151699</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
+              <Item>
+                <ProvidedNeedProduct>2157</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
+              </Item>
             </GoodConsumptionUpgrade>
             <NeedProvidedNeedAttributes>
               <ChangeNeedAttributesOf>
                 <Item>
                   <ProvidedProduct>151699</ProvidedProduct>
+                </Item>
+                <Item>
+                  <ProvidedProduct>2157</ProvidedProduct>
                 </Item>
               </ChangeNeedAttributesOf>
               <AdditionalNeedAttributes>
@@ -98,3 +104,4 @@
   </Group>
 
 </ModOps>
+
