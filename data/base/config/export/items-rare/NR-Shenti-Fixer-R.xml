@@ -1,22 +1,22 @@
 <ModOps>
-  <!-- Item Definition GUID:1600000170 - 1600000173 | LineID:1600000170 - 1600000171 -->
+  <!-- Item Definition GUID:1600001386 - 1600001387 | LineID:1600001386 - 1600001387 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>Item</Template>
         <Values>
           <Standard>
-            <GUID>1600000170</GUID>
-            <Name>Specialist NR-RoastRareMeat-R</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-RoastRareMeat-R.png</IconFilename>
-            <InfoDescription>1600000171</InfoDescription>
+            <GUID>1600001386</GUID>
+            <Name>Specialist NR-Shenti-Fixer-R</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Shenti-Fixer-R.png</IconFilename>
+            <InfoDescription>1600001387</InfoDescription>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000171</GUID>
+                <GUID>1600001387</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
@@ -24,18 +24,20 @@
                 <GUID>31046</GUID>
               </Item>
             </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
-            <Niche>Finance</Niche>
+            <Niche>Culture</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
-            <BarkPool>83338</BarkPool> 
+            <BarkPool>0</BarkPool> 
             <Rarity>Rare</Rarity>
+            <Origin>DLC03</Origin>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600000170</OasisId>
+            <OasisId>1600001386</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -44,18 +46,18 @@
 
   <!-- Buff Definitions-->
   <Group>
-    <!-- BuildingEffect Definition -->
+    <!-- BuildingBuff Definition -->
     <ModOp Type="addNextSibling" GUID="80193">
       <Asset>
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000171</GUID>
-            <Name>Specialist NR-RoastRareMeat-R BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-RoastRareMeat-R.png</IconFilename>
+            <GUID>1600001387</GUID>
+            <Name>Specialist NR-Shenti-Fixer-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Shenti-Fixer-R.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000170</OasisId>
+            <OasisId>1600001386</OasisId>
           </Text>
           <Buff>
             <SourceCategory>Item</SourceCategory>
@@ -63,39 +65,38 @@
           <ResidenceUpgrade>
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>31768</ProvidedNeedProduct>
-                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Rare"/></AmountInPercent>
-              </Item>
-              <Item>
-                <ProvidedNeedProduct>151692</ProvidedNeedProduct>
-                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Rare"/></AmountInPercent>
+                <ProvidedNeedProduct>151695</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
             <NeedProvidedNeedAttributes>
               <ChangeNeedAttributesOf>
                 <Item>
-                  <ProvidedProduct>31768</ProvidedProduct> 
-                </Item>
-                <Item>
-                  <ProvidedProduct>151692</ProvidedProduct> 
+                  <ProvidedProduct>151695</ProvidedProduct>
                 </Item>
               </ChangeNeedAttributesOf>
               <AdditionalNeedAttributes>
-                <Population>
+                <Money>
                   <AmountOrPercent>
-                    <Value>1</Value>
+                    <Value>-1</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
-                </Population>
-                <Money>
+                </Money>
+                <Happiness>
                   <AmountOrPercent>
                     <Value>2</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
-                </Money>
+                </Happiness>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
                 <Health>
                   <AmountOrPercent>
-                    <Value>-1</Value>
+                    <Value>2</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Health>
@@ -105,6 +106,7 @@
         </Values>
       </Asset>
     </ModOp>
+
   </Group>
 
 </ModOps>

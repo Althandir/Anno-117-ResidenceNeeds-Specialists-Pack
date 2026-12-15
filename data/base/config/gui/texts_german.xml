@@ -53,15 +53,15 @@
       <LineId>1600000117</LineId>
     </Text>
 
-    <!-- Specialist NR-RoastRareMeat-R -->
+    <!-- Specialist NR-CRoastEMeat-Rush-R -->
     <!-- Title -->
     <Text>
-      <Text>Gehetzte Bräterin</Text>
+      <Text>Gehetzte Metzgerin</Text>
       <LineId>1600000170</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Brät den Braten sehr schnell... leider nicht lang genug.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>verarbeitet das Fleisch extrem schnell... Wieso ist denn nun jeder Krank?.&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000171</LineId>
     </Text>
 
@@ -513,12 +513,12 @@
     <!-- Specialist NR-ScribingSets-Art-R -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder]</Text>
+      <Text>Young Artist</Text>
       <LineId>1600001372</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Loves to create Art &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>Liebt es Kunst zu malen &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001373</LineId>
     </Text>
 
@@ -530,14 +530,14 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Every breadcrumb moving through his hands becomes coin for the empire. &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>Jeder Brotkrumen der durch seine Hände geht wird zur baren Münze für das Reich. &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001369</LineId>
     </Text>
 
     <!-- Specialist NR-Kollurion-DryMask-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Drymask Creator</Text>
+      <Text>Kollaria Festa, Trockenmaskenbilderin</Text>
       <LineId>1600001376</LineId>
     </Text>
     <!-- Description -->
@@ -549,19 +549,19 @@
     <!-- Specialist NR-ECollar-Personal-R -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Individual Collarcreator</Text>
+      <Text>Individueller Kragennäher</Text>
       <LineId>1600001374</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Dein Halsreif sollte auch deine Persönlichkeit wiederspiegeln." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Dein Zierkragen sollte auch deine tiefste Persönlichkeit wiederspiegeln." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001375</LineId>
     </Text>
 
     <!-- Specialist NR-Talisman-Luck-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Worshipper of Luck</Text>
+      <Text>[Placeholder], Gläubiger des Glücks</Text>
       <LineId>1600001378</LineId>
     </Text>
     <!-- Description -->
@@ -573,7 +573,7 @@
     <!-- Specialist NR-Kayk-Tasty-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Tasty Kayk Baker</Text>
+      <Text>[Placeholder], Leckerer Kayk Bäcker</Text>
       <LineId>1600001380</LineId>
     </Text>
     <!-- Description -->
@@ -585,7 +585,7 @@
     <!-- Specialist NR-BLotusTee-Hot-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Experienced Tee Brewer</Text>
+      <Text>[Placeholder], Erfahrener Tee Brauer</Text>
       <LineId>1600001382</LineId>
     </Text>
     <!-- Description -->

@@ -53,15 +53,15 @@
       <LineId>1600000117</LineId>
     </Text>
 
-    <!-- Specialist NR-RoastRareMeat-R -->
+    <!-- Specialist NR-CRoastEMeat-Rush-R -->
     <!-- Title -->
     <Text>
-      <Text>Rushed Roaster</Text>
+      <Text>Rushed Butcher</Text>
       <LineId>1600000170</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Cooks the roast very quickly... unfortunately not long enough. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>Preps the meat very quickly... Why is everyone ill now?. &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600000171</LineId>
     </Text>
 
@@ -513,7 +513,7 @@
     <!-- Specialist NR-ScribingSets-Art-R -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder]</Text>
+      <Text>Young Artist</Text>
       <LineId>1600001372</LineId>
     </Text>
     <!-- Description -->
@@ -537,7 +537,7 @@
     <!-- Specialist NR-Kollurion-DryMask-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Drymask Creator</Text>
+      <Text>Kollaria Festa, Drymask Creator</Text>
       <LineId>1600001376</LineId>
     </Text>
     <!-- Description -->
@@ -549,12 +549,12 @@
     <!-- Specialist NR-ECollar-Personal-R -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Individual Collarcreator</Text>
+      <Text>Individual Collartailor</Text>
       <LineId>1600001374</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"Your Collar shall represent your deepest personality." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Your collar shall represent your deepest personality." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001375</LineId>
     </Text>
 

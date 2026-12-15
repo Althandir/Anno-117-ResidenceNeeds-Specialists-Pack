@@ -38,6 +38,12 @@
     <Item>
       <ItemLink>1600001374</ItemLink>
     </Item>
+    <Item>
+      <ItemLink>1600001386</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000170</ItemLink>
+    </Item>
   </ModOp>
 
   <!-- RewardPool Epic -->
@@ -118,6 +124,7 @@
   </ModOp>
 
 </ModOps>
+
 
 
 

@@ -20,6 +20,7 @@
   <!-- Rare Specialists -->
   <Group>
     <Include File="items-rare/NR-BirdTongue-R.xml" />
+    <Include File="items-rare/NR-CRoastEMeat-Rush-R.xml" />
     <Include File="items-rare/NR-ECollar-Personal-R.xml" />
     <Include File="items-rare/NR-FineGlass-R.xml" />
 
@@ -32,9 +33,9 @@
     <Include File="items-rare/NR-GoodsMercury-R.xml" />
 
     <Include File="items-rare/NR-OliveOil-R.xml" />
-    <Include File="items-rare/NR-RoastRareMeat-R.xml" />
     <Include File="items-rare/NR-ScribingSets-Art-R.xml" />
-
+    <Include File="items-rare/NR-Shenti-Fixer-R.xml" />
+    
     <Include File="items-rare/NR-Soap-R.xml" />
     <Include File="items-rare/NR-Toga-R.xml" />
     <Include File="items-rare/NR-Wigs-R.xml" />
