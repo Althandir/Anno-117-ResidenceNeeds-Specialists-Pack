@@ -69,11 +69,11 @@
             <GoodConsumptionUpgrade>
               <Item>
                 <ProvidedNeedProduct>151702</ProvidedNeedProduct>
-                <AmountInPercent>15</AmountInPercent>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
               <Item>
                 <ProvidedNeedProduct>2150</ProvidedNeedProduct>
-                <AmountInPercent>15</AmountInPercent>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
             <NeedProvidedNeedAttributes>
@@ -173,11 +173,11 @@
             <GoodConsumptionUpgrade>
               <Item>
                 <ProvidedNeedProduct>151702</ProvidedNeedProduct>
-                <AmountInPercent>15</AmountInPercent>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
               <Item>
                 <ProvidedNeedProduct>2150</ProvidedNeedProduct>
-                <AmountInPercent>15</AmountInPercent>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
             <NeedProvidedNeedAttributes>

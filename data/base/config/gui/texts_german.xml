@@ -513,7 +513,7 @@
     <!-- Specialist NR-ScribingSets-Art-R -->
     <!-- Title -->
     <Text>
-      <Text>Young Artist</Text>
+      <Text>Junger Künstler</Text>
       <LineId>1600001372</LineId>
     </Text>
     <!-- Description -->
@@ -525,7 +525,7 @@
     <!-- Specialist NR-Bread-Custodes-Toll-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Tollmaster of Bread</Text>
+      <Text>Portorius, Zollmeister des Brotes</Text>
       <LineId>1600001368</LineId>
     </Text>
     <!-- Description -->
@@ -549,7 +549,7 @@
     <!-- Specialist NR-ECollar-Personal-R -->
     <!-- Title -->
     <Text>
-      <Text>Individueller Kragennäher</Text>
+      <Text>Individuelle Kragennäherin</Text>
       <LineId>1600001374</LineId>
     </Text>
     <!-- Description -->
@@ -573,7 +573,7 @@
     <!-- Specialist NR-Kayk-Tasty-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Leckerer Kayk Bäcker</Text>
+      <Text>Keka-en-set, Leckerer Kayk Bäcker</Text>
       <LineId>1600001380</LineId>
     </Text>
     <!-- Description -->
@@ -585,7 +585,7 @@
     <!-- Specialist NR-BLotusTee-Hot-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Erfahrener Tee Brauer</Text>
+      <Text>Lotian, Erfahrener Tee Brauer</Text>
       <LineId>1600001382</LineId>
     </Text>
     <!-- Description -->
@@ -597,15 +597,38 @@
     <!-- Specialist NR-Kalasiris-Faith-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Näher der Priesterinnen</Text>
+      <Text>Persönlicher Näher der Priesterinnen</Text>
       <LineId>1600001384</LineId>
     </Text>
     <!-- Description -->
     <Text>
       <Text>Stattet die Priesterinnen perfekt aus &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
-      <LineId>1600001383</LineId>
+      <LineId>1600001385</LineId>
     </Text>
 
+    <!-- Specialist NR-Shenti-Cleaner-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Da-Shentu, Reiniger des Schenti</Text>
+      <LineId>1600001386</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Hier. So gut wie neu." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001387</LineId>
+    </Text>
+
+    <!-- Specialist NR-DHorns-BadHear-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Schwerhöriger Kelte</Text>
+      <LineId>1600001388</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Was?! Was hast du gesagt?! HOL MIR MAL MEIN HÖRHORN! ICH VERSTEHE DICH NICHT!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001389</LineId>
+    </Text> 
 
   </ModOp>
 </ModOps>

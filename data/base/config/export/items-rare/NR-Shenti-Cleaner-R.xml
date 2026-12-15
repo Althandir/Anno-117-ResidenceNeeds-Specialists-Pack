@@ -7,8 +7,8 @@
         <Values>
           <Standard>
             <GUID>1600001386</GUID>
-            <Name>Specialist NR-Shenti-Fixer-R</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Shenti-Fixer-R.png</IconFilename>
+            <Name>Specialist NR-Shenti-Cleaner-R</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Shenti-Cleaner-R.png</IconFilename>
             <InfoDescription>1600001387</InfoDescription>
           </Standard>
           <Effect>
@@ -53,8 +53,8 @@
         <Values>
           <Standard>
             <GUID>1600001387</GUID>
-            <Name>Specialist NR-Shenti-Fixer-R BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Shenti-Fixer-R.png</IconFilename>
+            <Name>Specialist NR-Shenti-Cleaner-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Shenti-Cleaner-R.png</IconFilename>
           </Standard>
           <Text>
             <OasisId>1600001386</OasisId>
@@ -66,7 +66,7 @@
             <GoodConsumptionUpgrade>
               <Item>
                 <ProvidedNeedProduct>151695</ProvidedNeedProduct>
-                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Rare"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>
             <NeedProvidedNeedAttributes>

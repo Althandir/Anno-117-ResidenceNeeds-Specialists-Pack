@@ -525,7 +525,7 @@
     <!-- Specialist NR-Bread-Custodes-Toll-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Tollmaster of Bread</Text>
+      <Text>Portorius, Tollmaster of Bread</Text>
       <LineId>1600001368</LineId>
     </Text>
     <!-- Description -->
@@ -573,7 +573,7 @@
     <!-- Specialist NR-Kayk-Tasty-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Tasty Kayk Baker</Text>
+      <Text>Keka-en-set, Tasty Kayk Baker</Text>
       <LineId>1600001380</LineId>
     </Text>
     <!-- Description -->
@@ -585,7 +585,7 @@
     <!-- Specialist NR-BLotusTee-Hot-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Experienced Tee Brewer</Text>
+      <Text>Lotian, Experienced Tee Brewer</Text>
       <LineId>1600001382</LineId>
     </Text>
     <!-- Description -->
@@ -597,14 +597,38 @@
     <!-- Specialist NR-Kalasiris-Faith-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Dresser of the priestesses</Text>
+      <Text>Personal Dresser of the Chanters</Text>
       <LineId>1600001384</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Perfectly equips the priestesses &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
-      <LineId>1600001383</LineId>
+      <Text>Perfectly equips the chanters &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001385</LineId>
     </Text>
+
+    <!-- Specialist NR-Shenti-Cleaner-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Da-Shentu, Cleaner of the Shenti</Text>
+      <LineId>1600001386</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Here. As good as new." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001387</LineId>
+    </Text>   
+
+    <!-- Specialist NR-DHorns-BadHear-R -->
+    <!-- Title -->
+    <Text>
+      <Text>Near-Deaf Celt</Text>
+      <LineId>1600001388</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"What?! What'd you said?! GET ME MY HEARINGHORN! I DON'T UNDERSTAND YOU!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001389</LineId>
+    </Text> 
   </ModOp>
 </ModOps>
 
