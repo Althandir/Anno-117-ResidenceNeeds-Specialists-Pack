@@ -47,11 +47,13 @@
     <Include File="items-epic/NDR-Forum-Horses-E.xml" />
     <Include File="items-epic/NR-Bath-Milk-E.xml" />
     <Include File="items-epic/NR-Beer-E.xml" />
+    <Include File="items-epic/NR-BLotusTee-Hot-E.xml" />
     <Include File="items-epic/NR-Bread-Custodes-Toll-E.xml" />
     <Include File="items-epic/NR-Cheese-E.xml" />
     <Include File="items-epic/NR-FPitFanum-Perfume-E.xml" />
     <Include File="items-epic/NR-Garum-E.xml" />
     <Include File="items-epic/NR-IvCasket-Fire-E.xml" />
+    <Include File="items-epic/NR-Kayk-Tasty-E.xml" />   
     <Include File="items-epic/NR-Kollurion-DryMask-E.xml" />
     <Include File="items-epic/NR-LibGram-Copier-E.xml" />
     <Include File="items-epic/NR-MarketForum-Dates-E.xml" />

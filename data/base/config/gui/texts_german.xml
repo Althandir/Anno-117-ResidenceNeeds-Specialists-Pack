@@ -510,18 +510,6 @@
       <LineId>1600001355</LineId>
     </Text>
 
-    <!-- Specialist NR-IvCasket-Fire-E -->
-    <!-- Title -->
-    <Text>
-      <Text>Teti-Safe, Golden Hardener</Text>
-      <LineId>1600001354</LineId>
-    </Text>
-    <!-- Description -->
-    <Text>
-      <Text>"Put your memories in here and it will survive the heaviest inferno." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
-      <LineId>1600001355</LineId>
-    </Text>
-
     <!-- Specialist NR-ScribingSets-Art-R -->
     <!-- Title -->
     <Text>
@@ -530,7 +518,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>[Placeholder] &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>Loves to create Art &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001373</LineId>
     </Text>
 
@@ -542,7 +530,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>[Placeholder] &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>Every breadcrumb moving through his hands becomes coin for the empire. &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001369</LineId>
     </Text>
 
@@ -568,6 +556,42 @@
     <Text>
       <Text>"Your Collar shall represent your deepest personality." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001375</LineId>
+    </Text>
+
+    <!-- Specialist NR-Talisman-Luck-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Worshipper of Luck</Text>
+      <LineId>1600001378</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Always carry this talisman around. It will grant you luck." &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001379</LineId>
+    </Text>
+
+    <!-- Specialist NR-Kayk-Tasty-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Tasty Kayk Baker</Text>
+      <LineId>1600001380</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Experiments with many different fresh seasons for her Kayks &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001381</LineId>
+    </Text>
+
+    <!-- Specialist NR-BLotusTee-Hot-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Experienced Tee Brewer</Text>
+      <LineId>1600001382</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Knows how to heat the tea without burning down a city &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001383</LineId>
     </Text>
 
   </ModOp>

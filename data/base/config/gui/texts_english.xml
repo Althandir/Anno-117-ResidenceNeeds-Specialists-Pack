@@ -570,6 +570,29 @@
       <LineId>1600001379</LineId>
     </Text>
 
+    <!-- Specialist NR-Kayk-Tasty-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Tasty Kayk Baker</Text>
+      <LineId>1600001380</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Experiments with many different fresh seasons for her Kayks &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001381</LineId>
+    </Text>
+
+    <!-- Specialist NR-BLotusTee-Hot-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Experienced Tee Brewer</Text>
+      <LineId>1600001382</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Knows how to heat the tea without burning down a city &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001383</LineId>
+    </Text>
 
   </ModOp>
 </ModOps>
