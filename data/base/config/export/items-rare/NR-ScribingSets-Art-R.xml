@@ -1,0 +1,100 @@
+<ModOps>
+  <!-- Item Definition GUID:1600001372 - 1600001373 | LineID:1600001372 - 1600001373 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001372</GUID>
+            <Name>Specialist NR-ScribingSets-Art-R</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-ScribingSets-Art-R.png</IconFilename>
+            <InfoDescription>1600001373</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001373</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>31046</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Diplomacy</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
+            <BarkPool>0</BarkPool> 
+            <Rarity>Rare</Rarity>
+            <Origin>DLC03</Origin>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001372</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- BuildingBuff Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001373</GUID>
+            <Name>Specialist NR-ScribingSets-Art-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-ScribingSets-Art-R.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001372</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>151702</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Rare"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>151702</ProvidedProduct>
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>2</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+                <Happiness>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Happiness>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+  </Group>
+
+</ModOps>

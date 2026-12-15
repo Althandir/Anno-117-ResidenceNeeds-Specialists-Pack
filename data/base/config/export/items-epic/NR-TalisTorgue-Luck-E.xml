@@ -1,0 +1,107 @@
+<ModOps>
+  <!-- Item Definition GUID:1600001378 - 1600001379 | LineID:1600001378 - 1600001379 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001378</GUID>
+            <Name>Specialist NR-TalisTorgue-Luck-E</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-TalisTorgue-Luck-E.png</IconFilename>
+            <InfoDescription>1600001379</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001379</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>31046</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Diplomacy</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
+            <BarkPool>0</BarkPool>
+            <Rarity>Epic</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001378</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- BuildingBuff Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001379</GUID>
+            <Name>Specialist NR-TalisTorgue-Luck-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-TalisTorgue-Luck-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001378</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>151699</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>2157</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>151699</ProvidedProduct>
+                </Item>
+                <Item>
+                  <ProvidedProduct>2157</ProvidedProduct>
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Belief>
+                  <AmountOrPercent>
+                    <Value>2</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Belief>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>2</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+  </Group>
+
+</ModOps>
+

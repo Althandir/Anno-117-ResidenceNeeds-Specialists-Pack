@@ -178,13 +178,13 @@
                 </Population>
                 <Knowledge>
                   <AmountOrPercent>
-                    <Value>1</Value>
+                    <Value>2</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Knowledge>
                 <Health>
                   <AmountOrPercent>
-                    <Value>5</Value>
+                    <Value>4</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Health>

@@ -1,0 +1,106 @@
+<ModOps>
+  <!-- Item Definition GUID:1600001376 - 1600001377 | LineID:1600001376 - 1600001377 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001376</GUID>
+            <Name>Specialist NR-Kollurion-DryMask-E</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Kollurion-DryMask-E.png</IconFilename>
+            <InfoDescription>1600001377</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001377</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>31046</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Diplomacy</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
+            <BarkPool>0</BarkPool> 
+            <Rarity>Epic</Rarity>
+            <Origin>DLC03</Origin>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001376</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- BuildingBuff Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001377</GUID>
+            <Name>Specialist NR-Kollurion-DryMask-E BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-Kollurion-DryMask-E.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001376</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>151694</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>151694</ProvidedProduct>
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Health>
+                  <AmountOrPercent>
+                    <Value>-2</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Health>
+                <Belief>
+                  <AmountOrPercent>
+                    <Value>3</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Belief>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>3</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+  </Group>
+
+</ModOps>

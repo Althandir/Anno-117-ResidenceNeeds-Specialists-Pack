@@ -1,94 +1,100 @@
 <ModOps>
-<!-- Item Definition GUID:1600000327 - 1600000328 | LineID:1600000327 - 1600000328 -->
-    <Group>
-        <ModOp Type="addNextSibling" GUID="106410">
-        <Asset>
-            <Template>Item</Template>
-            <Values>
-            <Standard>
-                <GUID>1600000327</GUID>
-                <Name>Specialist NR-BirdTongue-R</Name>
-                <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-BirdTongue-R.png</IconFilename>
-                <InfoDescription>1600000328</InfoDescription>
-            </Standard>
-            <Effect>
-                <EffectScope>Radius</EffectScope> 
-                <SourceCategory>Item</SourceCategory>
-                <Buffs>
-                    <Item>
-                        <GUID>1600000328</GUID>
-                    </Item>
-                </Buffs>
-                <Targets> <!-- Targets of Buff -->
-                    <Item>
-                        <GUID>31046</GUID>
-                    </Item>
-                </Targets>
-                <HideInGovernorsBar>1</HideInGovernorsBar>
-            </Effect>
-            <Item>
-                <Niche>Culture</Niche> 
-                <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
-                <BarkPool>83333</BarkPool> <!-- <GUID>83333</GUID> -->
-                <Rarity>Rare</Rarity> 
-            </Item>
-            <Locked>
-                <DefaultLockedState>0</DefaultLockedState>
-            </Locked>
-            <Text>
-                <OasisId>1600000327</OasisId>
-            </Text>
-            </Values>
-        </Asset>
-        </ModOp>
-    </Group>
-
-    <!-- Buff Definitions-->
-    <Group>
-    <!-- Buff Definition -->
-        <ModOp Type="addNextSibling" GUID="80193">
-        <Asset>
-            <Template>BuildingBuff</Template>
-            <Values>
-                <Standard>
-                    <GUID>1600000328</GUID>
-                    <Name>Specialist NR-BirdTongue-R BuildingBuff</Name>
-                    <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-BirdTongue-R.png</IconFilename>
-                </Standard>
-                <Text>
-                    <OasisId>1600000327</OasisId>
-                </Text>
-                <Buff>
-                  <SourceCategory>Item</SourceCategory>
-                  <IsStackable>0</IsStackable>
-                </Buff>
-                <ResidenceUpgrade>
-                    <GoodConsumptionUpgrade>
-                        <Item>
-                            <ProvidedNeedProduct>2155</ProvidedNeedProduct>
-                            <AmountInPercent><ModValue Insert="$ConsumptionModifier_Rare"/></AmountInPercent>
-                        </Item>
-                    </GoodConsumptionUpgrade>
-                    <NeedProvidedNeedAttributes>
-                        <ChangeNeedAttributesOf>
-                            <Item>
-                                <ProvidedProduct>2155</ProvidedProduct> <!-- <GUID>2155</GUID> -->
-                            </Item>
-                        </ChangeNeedAttributesOf>
-                        <AdditionalNeedAttributes>
-                            <Happiness>
-                                <AmountOrPercent>
-                                    <Value>3</Value>
-                                    <Percental>0</Percental>
-                                </AmountOrPercent>
-                            </Happiness>
-                        </AdditionalNeedAttributes>
-                    </NeedProvidedNeedAttributes>
-                </ResidenceUpgrade>
-            </Values>
-        </Asset>
+  <!-- Item Definition GUID:1600000327 - 1600000328 | LineID:1600000327 - 1600000328 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>Item</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000327</GUID>
+            <Name>Specialist NR-BirdTongue-R</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-BirdTongue-R.png</IconFilename>
+            <InfoDescription>1600000328</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600000328</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>31046</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Culture</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
+            <BarkPool>83333</BarkPool> <!-- <GUID>83333</GUID> -->
+            <Rarity>Rare</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600000327</OasisId>
+          </Text>
+        </Values>
+      </Asset>
     </ModOp>
-    
-    </Group>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- Buff Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600000328</GUID>
+            <Name>Specialist NR-BirdTongue-R BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-BirdTongue-R.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600000327</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+            <IsStackable>0</IsStackable>
+          </Buff>
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>2155</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Rare"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>2155</ProvidedProduct> <!-- <GUID>2155</GUID> -->
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Happiness>
+                  <AmountOrPercent>
+                    <Value>2</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Happiness>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>2</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+  </Group>
 
 </ModOps>

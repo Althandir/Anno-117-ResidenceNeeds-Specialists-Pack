@@ -1,45 +1,42 @@
 <ModOps>
-  <!-- Item Definition GUID:1600000264 - 1600000265 | LineID:1600000264 - 1600000265 -->
+  <!-- Item Definition GUID:1600001205 - 1600001206 | LineID:1600001205 - 1600001206 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>Item</Template>
         <Values>
           <Standard>
-            <GUID>1600000264</GUID>
-            <Name>Specialist ND-Horses-R3R4-R</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-Horses-R3R4-R.png</IconFilename>
-            <InfoDescription>1600000265</InfoDescription>
+            <GUID>1600001205</GUID>
+            <Name>Specialist ND-Loungers-RC3-C</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-Loungers-RC3-C.png</IconFilename>
+            <InfoDescription>1600001206</InfoDescription>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600000265</GUID>
+                <GUID>1600001206</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>3142</GUID>
-              </Item>
-              <Item>
-                <GUID>3145</GUID>
+                <GUID>6514</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
             <Niche>Economy</Niche>
-            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
-            <BarkPool>0</BarkPool> <!-- <GUID>0</GUID> -->
-            <Rarity>Rare</Rarity>
+            <TradePrice><ModValue Insert="$TradePrice_Common"/></TradePrice>
+            <BarkPool>0</BarkPool> 
+            <Rarity>Common</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600000264</OasisId>
+            <OasisId>1600001205</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -53,12 +50,12 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600000265</GUID>
-            <Name>Specialist ND-Horses-R3R4-R BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-Horses-R3R4-R.png</IconFilename>
+            <GUID>1600001206</GUID>
+            <Name>Specialist ND-Loungers-RC3-C BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-Loungers-RC3-C.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600000264</OasisId>
+            <OasisId>1600001205</OasisId>
           </Text>
           <Buff>
             <SourceCategory>Item</SourceCategory>
@@ -67,7 +64,7 @@
             <AdditionalNeedsDemand>
               <Needs>
                 <Item>
-                  <Need>174983</Need>
+                  <Need>173168</Need>
                 </Item>
               </Needs>
             </AdditionalNeedsDemand>

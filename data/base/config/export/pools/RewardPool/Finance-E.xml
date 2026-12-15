@@ -1,18 +1,34 @@
 <ModOps>
-<!-- Add to RewardPools -->
-<!-- RewardList Finance Epic -->
-<Group>
+  <!-- Add to RewardPools -->
+  <!-- RewardList Finance Epic -->
+  <Group>
     <ModOp Type="add" GUID="121862" Path="/Values/RewardPool/ItemsPool">
-    <Item>
+      <Item>
         <ItemLink>1600000262</ItemLink>
-    </Item> 
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000313</ItemLink>
-    </Item> 
-    <Item>
+      </Item>
+      <Item>
         <ItemLink>1600000695</ItemLink>
-    </Item> 
+      </Item>
+      <Item>
+        <ItemLink>1600001276</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001301</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001368</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001380</ItemLink>
+      </Item>
+      <Item>
+        <ItemLink>1600001384</ItemLink>
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>
+

@@ -29,7 +29,7 @@
           <Item>
             <Niche>Economy</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Common"/></TradePrice>
-            <BarkPool>0</BarkPool> <!-- <GUID>0</GUID> -->
+            <BarkPool>0</BarkPool> 
             <Rarity>Common</Rarity>
           </Item>
           <Locked>

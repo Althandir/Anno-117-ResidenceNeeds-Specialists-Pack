@@ -1,42 +1,42 @@
 <ModOps>
-  <!-- Item Definition GUID:1600001205 - 1600001206 | LineID:1600001205 - 1600001206 -->
+  <!-- Item Definition GUID:1600001207 - 1600001208 | LineID:1600001207 - 1600001208 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
         <Template>Item</Template>
         <Values>
           <Standard>
-            <GUID>1600001205</GUID>
-            <Name>Specialist ND-Loungers-RC3-R</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-Loungers-RC3-R.png</IconFilename>
-            <InfoDescription>1600001206</InfoDescription>
+            <GUID>1600001207</GUID>
+            <Name>Specialist ND-Necklaces-C3-C</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-Necklaces-C3-C.png</IconFilename>
+            <InfoDescription>1600001208</InfoDescription>
           </Standard>
           <Effect>
             <EffectScope>Radius</EffectScope>
             <SourceCategory>Item</SourceCategory>
             <Buffs>
               <Item>
-                <GUID>1600001206</GUID>
+                <GUID>1600001208</GUID>
               </Item>
             </Buffs>
             <Targets> <!-- Targets of Buff -->
               <Item>
-                <GUID>6514</GUID>
+                <GUID>6472</GUID>
               </Item>
             </Targets>
             <HideInGovernorsBar>1</HideInGovernorsBar>
           </Effect>
           <Item>
             <Niche>Economy</Niche>
-            <TradePrice><ModValue Insert="$TradePrice_Rare"/></TradePrice>
-            <BarkPool>0</BarkPool> <!-- <GUID>0</GUID> -->
-            <Rarity>Rare</Rarity>
+            <TradePrice><ModValue Insert="$TradePrice_Common"/></TradePrice>
+            <BarkPool>0</BarkPool> 
+            <Rarity>Common</Rarity>
           </Item>
           <Locked>
             <DefaultLockedState>0</DefaultLockedState>
           </Locked>
           <Text>
-            <OasisId>1600001205</OasisId>
+            <OasisId>1600001207</OasisId>
           </Text>
         </Values>
       </Asset>
@@ -50,12 +50,12 @@
         <Template>BuildingBuff</Template>
         <Values>
           <Standard>
-            <GUID>1600001206</GUID>
-            <Name>Specialist ND-Loungers-RC3-R BuildingBuff</Name>
-            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-Loungers-RC3-R.png</IconFilename>
+            <GUID>1600001208</GUID>
+            <Name>Specialist ND-Necklaces-C3-C BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/ND-Necklaces-C3-C.png</IconFilename>
           </Standard>
           <Text>
-            <OasisId>1600001205</OasisId>
+            <OasisId>1600001207</OasisId>
           </Text>
           <Buff>
             <SourceCategory>Item</SourceCategory>
@@ -64,7 +64,7 @@
             <AdditionalNeedsDemand>
               <Needs>
                 <Item>
-                  <Need>173168</Need>
+                  <Need>174425</Need>
                 </Item>
               </Needs>
             </AdditionalNeedsDemand>

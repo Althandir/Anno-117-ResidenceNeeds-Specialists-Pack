@@ -1,12 +1,15 @@
 <ModOps>
-<!-- Add to RewardPools -->
-<!-- RewardList Nature Epic -->
-<Group>
+  <!-- Add to RewardPools -->
+  <!-- RewardList Nature Epic -->
+  <Group>
     <ModOp Type="add" GUID="121887" Path="/Values/RewardPool/ItemsPool">
-    <Item>
+      <Item>
         <ItemLink>1600000104</ItemLink>
-    </Item> 
+      </Item>
+      <Item>
+        <ItemLink>1600001380</ItemLink>
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>

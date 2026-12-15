@@ -1,0 +1,129 @@
+<ModOps>
+<!-- 
+###
+#   Contains Specialists for Latium Regional Traders & Raider
+### 
+  -->
+  <!-- RewardPool Common -->
+  <ModOp Type="add" GUID="83460,83464,83468" Path="/Values/RewardPool/ItemsPool">
+    <Item>
+      <ItemLink>1600000031</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001201</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000264</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001203</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001209</ItemLink>
+    </Item>
+  </ModOp>
+  <!-- RewardPool Rare -->
+  <ModOp Type="add" GUID="83461,83465,83469" Path="/Values/RewardPool/ItemsPool">
+    <Item>
+      <ItemLink>1600000562</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000568</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000572</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000570</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000574</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000158</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000196</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000160</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000214</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000327</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000182</ItemLink>
+    </Item>
+
+  </ModOp>
+
+  <!-- RewardPool Epic Traders -->
+  <ModOp Type="add" GUID="83462,83466,83470" Path="/Values/RewardPool/ItemsPool">
+    <Item>
+      <ItemLink>1600000104</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000114</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000116</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000313</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000695</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001272</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001293</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001368</ItemLink>
+    </Item>
+  </ModOp>
+
+  <!-- RewardPool Legendary Traders -->
+  <ModOp Type="add" GUID="83463,83467,83471" Path="/Values/RewardPool/ItemsPool">
+    <Item>
+      <ItemLink>1600000037</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000385</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000035</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000500</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600000044</ItemLink>
+    </Item>
+  </ModOp>
+</ModOps>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
