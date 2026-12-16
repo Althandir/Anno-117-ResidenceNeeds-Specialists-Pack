@@ -65,7 +65,7 @@
           <ResidenceUpgrade>
             <GoodConsumptionUpgrade>
               <Item>
-                <ProvidedNeedProduct>151691</ProvidedNeedProduct>
+                <ProvidedNeedProduct>151696</ProvidedNeedProduct>
                 <AmountInPercent><ModValue Insert="$ConsumptionModifier_Epic"/></AmountInPercent>
               </Item>
             </GoodConsumptionUpgrade>

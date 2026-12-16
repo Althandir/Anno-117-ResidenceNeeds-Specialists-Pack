@@ -36,7 +36,7 @@
     <Include File="items-rare/NR-OliveOil-R.xml" />
     <Include File="items-rare/NR-ScribingSets-Art-R.xml" />
     <Include File="items-rare/NR-Shenti-Cleaner-R.xml" />
-    
+
     <Include File="items-rare/NR-Soap-R.xml" />
     <Include File="items-rare/NR-Toga-R.xml" />
     <Include File="items-rare/NR-Wigs-R.xml" />
@@ -56,7 +56,7 @@
     <Include File="items-epic/NR-Garum-E.xml" />
     <Include File="items-epic/NR-IvCasket-Fire-E.xml" />
     <Include File="items-epic/NR-Kalasiris-Faith-E.xml" />
-    <Include File="items-epic/NR-Kayk-Tasty-E.xml" />   
+    <Include File="items-epic/NR-Kayk-Tasty-E.xml" />
     <Include File="items-epic/NR-Kollurion-DryMask-E.xml" />
     <Include File="items-epic/NR-LibGram-Copier-E.xml" />
     <Include File="items-epic/NR-MarketForum-Dates-E.xml" />
@@ -68,12 +68,13 @@
 
   <!-- Legendary Specialists -->
   <Group>
-    <Include File="items-legendary/NR-Tunics-L.xml" />
-    <Include File="items-legendary/NR-SandalsShoes-L.xml" />
-    <Include File="items-legendary/NR-Necklaces-L.xml" />
-    <Include File="items-legendary/NR-CShieldsMeat-L.xml" />
-    <Include File="items-legendary/NR-Soap-L.xml" />
     <Include File="items-legendary/NR-Chariots-L.xml" />
+    <Include File="items-legendary/NR-CShieldsMeat-L.xml" />
+    <Include File="items-legendary/NR-FPitTavern-Music-L.xml" />
+    <Include File="items-legendary/NR-Necklaces-L.xml" />
+    <Include File="items-legendary/NR-SandalsShoes-L.xml" />
+    <Include File="items-legendary/NR-Soap-L.xml" />
+    <Include File="items-legendary/NR-Tunics-L.xml" />
   </Group>
 
   <!-- Add to Pools -->

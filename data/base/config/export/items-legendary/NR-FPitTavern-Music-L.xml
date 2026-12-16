@@ -1,0 +1,413 @@
+<ModOps>
+  <!-- Item Definition GUID:1600001390 - 1600001396 | LineID:1600001390 - 1600001392  -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>ItemWithBoost</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001390</GUID>
+            <Name>Specialist NR-FPitTavern-Music-L</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-FPitTavern-Music-L.png</IconFilename>
+            <InfoDescription>1600001391</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Radius</EffectScope>
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001391</GUID>
+              </Item>
+            </Buffs>
+            <Targets> <!-- Targets of Buff -->
+              <Item>
+                <GUID>151967</GUID>
+              </Item>
+              <Item>
+                <GUID>3528</GUID>
+              </Item>
+            </Targets>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Finance</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
+            <BarkPool>0</BarkPool>
+            <Rarity>Legendary</Rarity>
+            <Origin>DLC03</Origin>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001390</OasisId>
+          </Text>
+
+          <ItemWithBoost>
+            <BoostCondition>
+              <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+              <Values>
+                <PreConditionList>
+                  <!-- Condition 1 - min. 2x Theater on Area -->
+                  <Condition>
+                    <Template>ConditionObjectCount</Template>
+                    <Values>
+                      <Condition/>
+                      <ConditionObjectCount>
+                        <Amount>2</Amount>
+                      </ConditionObjectCount>
+                      <ObjectFilter>
+                        <ObjectGUID>81446</ObjectGUID>
+                        <ObjectLocations>
+                          <Template>LocationFilter</Template>
+                          <Values>
+                            <LocationFilter>
+                              <ObjectLocations>
+                                <ObjectFilter>
+                                  <Template>ObjectFilter</Template>
+                                  <Values>
+                                    <ObjectFilter>
+                                      <UseContextObjects>1</UseContextObjects>
+                                    </ObjectFilter>
+                                  </Values>
+                                </ObjectFilter>
+                              </ObjectLocations>
+                            </LocationFilter>
+                          </Values>
+                        </ObjectLocations>
+                      </ObjectFilter>
+                    </Values>
+                  </Condition>
+                </PreConditionList>
+              </Values>
+            </BoostCondition>
+            <BoostBuffs>
+              <Item>
+                <GUID>1600001394</GUID>
+              </Item>
+            </BoostBuffs>
+            <BoostHint>1600001392</BoostHint>
+          </ItemWithBoost>
+
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <Group>
+    <!-- BuildingEffect Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001391</GUID>
+            <Name>Specialist NR-FPitTavern-Music-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-FPitTavern-Music-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001390</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600001392</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <!-- TODO: INFO FOR PLAYER -->
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>2166</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151701</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>2166</ProvidedProduct>
+                </Item>
+                <Item>
+                  <ProvidedProduct>151701</ProvidedProduct>
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Money>
+                  <AmountOrPercent>
+                    <Value>4</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Money>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+          <!-- TODO: END of INFO FOR PLAYER -->
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="135498">
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001392</GUID>
+            <Name>Specialist NR-FPitTavern-Music-L FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-FPitTavern-Music-L.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001393</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>150585</GUID>
+              </Item>
+              <Item>
+                <GUID>6514</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+            <EffectIconCategory>DoublePositive</EffectIconCategory>
+          </Effect>
+          <Text>
+            <OasisId>1600001390</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001393</GUID>
+            <Name>Specialist NR-FPitTavern-Music-L FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-FPitTavern-Music-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001390</OasisId>
+          </Text>
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>2166</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151701</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>2166</ProvidedProduct>
+                </Item>
+                <Item>
+                  <ProvidedProduct>151701</ProvidedProduct>
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Money>
+                  <AmountOrPercent>
+                    <Value>4</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Money>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- BOOSTED Buff Definitions-->
+  <Group>
+    <!-- BuildingEffect Definition -->
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001394</GUID>
+            <Name>Specialist NR-FPitTavern-Music-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-FPitTavern-Music-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001390</OasisId>
+          </Text>
+          <BuildingUpgrade>
+            <AdditionalFunctionalEffect>1600001395</AdditionalFunctionalEffect>
+          </BuildingUpgrade>
+          <!-- TODO: INFO FOR PLAYER -->
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>2166</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151701</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>2166</ProvidedProduct>
+                </Item>
+                <Item>
+                  <ProvidedProduct>151701</ProvidedProduct>
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Money>
+                  <AmountOrPercent>
+                    <Value>4</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Money>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>1</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+          <!-- TODO: END of INFO FOR PLAYER -->
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="135498">
+      <Asset>
+        <Template>Effect</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001395</GUID>
+            <Name>Specialist NR-FPitTavern-Music-L Boosted FunctionalEffect</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-FPitTavern-Music-L.png</IconFilename>
+          </Standard>
+          <Effect>
+            <EffectScope>StreetDistance</EffectScope>
+            <SourceCategory>Adjacency</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001396</GUID>
+              </Item>
+            </Buffs>
+            <Targets>
+              <Item>
+                <GUID>150585</GUID>
+              </Item>
+              <Item>
+                <GUID>6514</GUID>
+              </Item>
+            </Targets>
+            <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+            <EffectIconCategory>DoublePositive</EffectIconCategory>
+          </Effect>
+          <Text>
+            <OasisId>1600001390</OasisId>
+          </Text>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001396</GUID>
+            <Name>Specialist NR-FPitTavern-Music-L Boosted FunctionalEffect BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/ResiNeeds-Pack/NR-FPitTavern-Music-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001390</OasisId>
+          </Text>
+          <ResidenceUpgrade>
+            <GoodConsumptionUpgrade>
+              <Item>
+                <ProvidedNeedProduct>2166</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
+              </Item>
+              <Item>
+                <ProvidedNeedProduct>151701</ProvidedNeedProduct>
+                <AmountInPercent><ModValue Insert="$ConsumptionModifier_Legendary"/></AmountInPercent>
+              </Item>
+            </GoodConsumptionUpgrade>
+            <NeedProvidedNeedAttributes>
+              <ChangeNeedAttributesOf>
+                <Item>
+                  <ProvidedProduct>2166</ProvidedProduct>
+                </Item>
+                <Item>
+                  <ProvidedProduct>151701</ProvidedProduct>
+                </Item>
+              </ChangeNeedAttributesOf>
+              <AdditionalNeedAttributes>
+                <Money>
+                  <AmountOrPercent>
+                    <Value>5</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Money>
+                <Prestige>
+                  <AmountOrPercent>
+                    <Value>3</Value>
+                    <Percental>0</Percental>
+                  </AmountOrPercent>
+                </Prestige>
+              </AdditionalNeedAttributes>
+            </NeedProvidedNeedAttributes>
+          </ResidenceUpgrade>
+          <Buff>
+            <SourceCategory>Adjacency</SourceCategory>
+          </Buff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+</ModOps>
+
+
+
+
+
+
+
