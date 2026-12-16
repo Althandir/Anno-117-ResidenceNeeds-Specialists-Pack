@@ -629,6 +629,23 @@
       <Text>"What?! What'd you said?! GET ME MY HEARINGHORN! I DON'T UNDERSTAND YOU!" &#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001389</LineId>
     </Text> 
+
+    <!-- Specialist NR-FPitTavern-Music-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Domina Gagata, Iconic Musician</Text>
+      <LineId>1600001390</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>With an lunatic performance - Gagata binds all listeners to her and dominates the art of music. &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;&#xD;(Experimental: Would love to see feedback about this kind of Specialist)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001391</LineId>
+    </Text> 
+    <!-- Boosted Description -->
+    <Text>
+      <Text>Even has a talent in acting. &#xD;(2x Theatre on Island)</Text>
+      <LineId>1600001392</LineId>
+    </Text> 
   </ModOp>
 </ModOps>
 

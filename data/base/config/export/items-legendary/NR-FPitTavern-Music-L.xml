@@ -1,5 +1,5 @@
 <ModOps>
-  <!-- Item Definition GUID:1600001390 - 1600001393 | LineID:1600001390 - 1600001391  -->
+  <!-- Item Definition GUID:1600001390 - 1600001396 | LineID:1600001390 - 1600001392  -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -48,16 +48,16 @@
               <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
               <Values>
                 <PreConditionList>
-                  <!-- Condition 1 - min. 6x Clothier on Area -->
+                  <!-- Condition 1 - min. 2x Theater on Area -->
                   <Condition>
                     <Template>ConditionObjectCount</Template>
                     <Values>
                       <Condition/>
                       <ConditionObjectCount>
-                        <Amount>6</Amount>
+                        <Amount>2</Amount>
                       </ConditionObjectCount>
                       <ObjectFilter>
-                        <ObjectGUID>50611</ObjectGUID>
+                        <ObjectGUID>81446</ObjectGUID>
                         <ObjectLocations>
                           <Template>LocationFilter</Template>
                           <Values>
@@ -83,10 +83,10 @@
             </BoostCondition>
             <BoostBuffs>
               <Item>
-                <GUID>1600000502</GUID>
+                <GUID>1600001394</GUID>
               </Item>
             </BoostBuffs>
-            <BoostHint>1600000502</BoostHint>
+            <BoostHint>1600001392</BoostHint>
           </ItemWithBoost>
 
         </Values>
