@@ -429,7 +429,7 @@
     <!-- Specialist NDR-Forum-Horses-E -->
     <!-- Title -->
     <Text>
-      <Text>NDR-Forum-Horses-E, Parademaster</Text>
+      <Text>Horsius Paradicus, Parademaster</Text>
       <LineId>1600001272</LineId>
     </Text>
     <!-- Description -->
@@ -441,7 +441,7 @@
     <!-- Specialist NR-Bath-Milk-E -->
     <!-- Title -->
     <Text>
-      <Text>NR-Bath-Milk-E, Balneator Lactis</Text>
+      <Text>Lactis Primus, Balneator Lactis</Text>
       <LineId>1600001276</LineId>
     </Text>
     <!-- Description -->
@@ -465,7 +465,7 @@
     <!-- Specialist NR-FPitFanum-Perfume-E -->
     <!-- Title -->
     <Text>
-      <Text>NR-FPitFanum-Perfume-E, Dame mit dem Heiligen Geruch</Text>
+      <Text>Valeria Perfuma, Dame mit dem Heiligen Geruch</Text>
       <LineId>1600001297</LineId>
     </Text>
     <!-- Description -->
@@ -477,7 +477,7 @@
     <!-- Specialist NR-MarketForum-Dates-E -->
     <!-- Title -->
     <Text>
-      <Text>NR-MarketForum-Dates-E, Dattel Liebhaber</Text>
+      <Text>Amalia Sweetica, Dattel Liebhaberin</Text>
       <LineId>1600001301</LineId>
     </Text>
     <!-- Description -->
