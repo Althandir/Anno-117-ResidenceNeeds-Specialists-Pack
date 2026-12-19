@@ -650,24 +650,24 @@
     <!-- Specialist NDR-Theater-Wigs-E -->
     <!-- Title -->
     <Text>
-      <Text>Domina Gagata, Formwandler</Text>
+      <Text>[Placeholder], Formwandler</Text>
       <LineId>1600001440</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Danke seinem neuem Haar kann er nun verschiedenste Rollen einnehmen. &#xD;&#xD;(Effect applies to: Patricians, Nobles, Gymnasiarchs requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>Dank seinem neuem Haar kann er nun verschiedenste Rollen einnehmen. &#xD;&#xD;(Effekt wirkt auf: Patrizier, Edelmänner, Gymnasiarchen in Reichweite des Gebäudes.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001441</LineId>
     </Text> 
 
     <!-- Specialist NDR-T2Reli-RoastBeef-E -->
     <!-- Title -->
     <Text>
-      <Text>Domina Gagata, Missverstandener Opferer</Text>
+      <Text>[Placeholder], Missverstandener Opferer</Text>
       <LineId>1600001440</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>"DOCH NICHT SOLCHES FLEISCH!... Ich meinte Röstfleisch aus Albion! Möge Jupiter mir beistehen!" &#xD;&#xD;(Effect applies to: Patricians, Equites, Alderman requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"DOCH NICHT SOLCHES FLEISCH!... Ich meinte Röstfleisch aus Albion! Möge Jupiter mir beistehen!" &#xD;&#xD;(Effekt wirkt auf: Patrizier, Equites, Älteste in Reichweite des Gebäudes.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001441</LineId>
     </Text> 
 
