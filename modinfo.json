@@ -68,38 +68,47 @@
   {
     "TradePrice_Common":
     {
+      "label": "Tradeprice Common Specialists",
       "default": "3000"
     },
     "TradePrice_Rare":
     {
+      "label": "Tradeprice Rare Specialists",
       "default": "15000"
     },
     "TradePrice_Epic":
     {
+      "label": "Tradeprice Epic Specialists",
       "default": "100000"
     },
     "TradePrice_Legendary":
     {
+      "label": "Tradeprice Legendary Specialists",
       "default": "500000"
     },
     "ConsumptionModifier_Common":
     {
+      "label": "ConsumptionModifier - Common Specialists",
       "default": "5.0"
     },
     "ConsumptionModifier_Rare":
     {
+      "label": "ConsumptionModifier - Rare Specialists",
       "default": "10.0"
     },
     "ConsumptionModifier_Epic":
     {
+      "label": "ConsumptionModifier - Epic Specialists",
       "default": "15.0"
     },
     "ConsumptionModifier_Legendary":
     {
+      "label": "ConsumptionModifier - Legendary Specialists",
       "default": "15.0"
     },
     "NeedReward_Rare_Religious_Goods":
     {
+      "label": "Belief Value - Rare Religious Specialists",
       "default": "3"
     }
   }
