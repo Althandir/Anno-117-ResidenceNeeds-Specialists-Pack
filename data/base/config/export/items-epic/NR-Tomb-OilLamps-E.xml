@@ -121,12 +121,6 @@
               <Item>
                 <GUID>152041</GUID>
               </Item>
-              <Item>
-                <GUID>3145</GUID>
-              </Item>
-              <Item>
-                <GUID>3142</GUID>
-              </Item>
             </Targets>
             <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
             <HideInGovernorsBar>1</HideInGovernorsBar>

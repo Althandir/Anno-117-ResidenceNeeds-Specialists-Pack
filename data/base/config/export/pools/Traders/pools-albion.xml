@@ -77,6 +77,12 @@
     <Item>
       <ItemLink>1600001368</ItemLink>
     </Item>
+    <Item>
+      <ItemLink>1600001440</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001444</ItemLink>
+    </Item>
   </ModOp>
 
   <!-- RewardPool Legendary Traders -->
@@ -101,6 +107,7 @@
     </Item>
   </ModOp>
 </ModOps>
+
 
 
 

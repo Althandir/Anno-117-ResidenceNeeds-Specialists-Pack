@@ -47,6 +47,8 @@
     <Include File="items-epic/AllGoods-Red-E.xml" />
 
     <Include File="items-epic/NDR-Forum-Horses-E.xml" />
+    <Include File="items-epic/NDR-T2Reli-RoastBeef-E.xml" />
+    <Include File="items-epic/NDR-Theater-Wigs-E.xml" />
     <Include File="items-epic/NR-Bath-Milk-E.xml" />
     <Include File="items-epic/NR-Beer-E.xml" />
     <Include File="items-epic/NR-BLotusTee-Hot-E.xml" />
