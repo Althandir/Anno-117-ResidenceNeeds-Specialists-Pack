@@ -179,7 +179,7 @@
                 <GUID>150585</GUID>
               </Item>
               <Item>
-                <GUID>6514</GUID>
+                <GUID>3145</GUID>
               </Item>
             </Targets>
             <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
@@ -291,13 +291,13 @@
               <AdditionalNeedAttributes>
                 <Money>
                   <AmountOrPercent>
-                    <Value>4</Value>
+                    <Value>5</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Money>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>6</Value>
+                    <Value>4</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>
@@ -334,7 +334,7 @@
                 <GUID>150585</GUID>
               </Item>
               <Item>
-                <GUID>6514</GUID>
+                <GUID>3145</GUID>
               </Item>
             </Targets>
             <ExcludeEffectSourceGUID>0</ExcludeEffectSourceGUID>
@@ -383,13 +383,13 @@
               <AdditionalNeedAttributes>
                 <Money>
                   <AmountOrPercent>
-                    <Value>4</Value>
+                    <Value>5</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Money>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>6</Value>
+                    <Value>4</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>
