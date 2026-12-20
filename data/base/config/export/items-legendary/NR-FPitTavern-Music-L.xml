@@ -297,7 +297,7 @@
                 </Money>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>1</Value>
+                    <Value>6</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>
@@ -383,13 +383,13 @@
               <AdditionalNeedAttributes>
                 <Money>
                   <AmountOrPercent>
-                    <Value>5</Value>
+                    <Value>4</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Money>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>3</Value>
+                    <Value>6</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>
