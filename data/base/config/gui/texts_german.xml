@@ -663,12 +663,12 @@
     <!-- Title -->
     <Text>
       <Text>Frustratus Ferox, Missverstandener Opferer</Text>
-      <LineId>1600001440</LineId>
+      <LineId>1600001444</LineId>
     </Text>
     <!-- Description -->
     <Text>
       <Text>"DOCH NICHT SOLCHES FLEISCH!... Ich meinte Röstfleisch aus Albion! Möge Jupiter mir beistehen!" &#xD;&#xD;(Effekt wirkt auf: Patrizier, Equites, Älteste in Reichweite des Gebäudes.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
-      <LineId>1600001441</LineId>
+      <LineId>1600001445</LineId>
     </Text> 
 
 
