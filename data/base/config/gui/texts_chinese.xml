@@ -646,5 +646,30 @@
       <Text>Even has a talent in acting. &#xD;(2x Theatre on Island)</Text>
       <LineId>1600001392</LineId>
     </Text> 
+
+    <!-- Specialist NDR-Theater-Wigs-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Galerius Impersonatus, Shapeshifter</Text>
+      <LineId>1600001440</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>He can play so many roles thanks to his new hair. &#xD;&#xD;(Effect applies to: Patricians, Nobles, Gymnasiarchs requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001441</LineId>
+    </Text> 
+
+    <!-- Specialist NDR-T2Reli-RoastBeef-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Frustratus Ferox, Missunderstood Sacrificer</Text>
+      <LineId>1600001440</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"NOT SUCH FLESH!... I meant roasted flesh from Albion! May Jupiter help me!" &#xD;&#xD;(Effect applies to: Patricians, Equites, Alderman requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001441</LineId>
+    </Text> 
+
   </ModOp>
 </ModOps>
