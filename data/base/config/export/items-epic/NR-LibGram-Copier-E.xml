@@ -190,15 +190,9 @@
                 </Item>
               </ChangeNeedAttributesOf>
               <AdditionalNeedAttributes>
-                <Money>
-                  <AmountOrPercent>
-                    <Value>1</Value>
-                    <Percental>0</Percental>
-                  </AmountOrPercent>
-                </Money>
                 <FireSafety>
                   <AmountOrPercent>
-                    <Value>1</Value>
+                    <Value>3</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </FireSafety>
