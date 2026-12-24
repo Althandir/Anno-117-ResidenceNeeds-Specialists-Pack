@@ -1,6 +1,6 @@
 {
   "ModID": "althandir-altdolphin-specialists-residenceneeds-pack",
-  "Version": "3.0.3",
+  "Version": "3.0.4",
   "Anno": 8,
   "IncompatibleIds": null,
   "ModDependencies": null,
@@ -89,22 +89,22 @@
     "ConsumptionModifier_Common":
     {
       "label": "ConsumptionModifier - Common Specialists",
-      "default": "5.0"
+      "default": "10.0"
     },
     "ConsumptionModifier_Rare":
     {
       "label": "ConsumptionModifier - Rare Specialists",
-      "default": "10.0"
+      "default": "15.0"
     },
     "ConsumptionModifier_Epic":
     {
       "label": "ConsumptionModifier - Epic Specialists",
-      "default": "15.0"
+      "default": "20.0"
     },
     "ConsumptionModifier_Legendary":
     {
       "label": "ConsumptionModifier - Legendary Specialists",
-      "default": "15.0"
+      "default": "20.0"
     },
     "NeedReward_Rare_Religious_Goods":
     {
