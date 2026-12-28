@@ -73,6 +73,7 @@
     <Include File="items-legendary/NR-Chariots-L.xml" />
     <Include File="items-legendary/NR-CShieldsMeat-L.xml" />
     <Include File="items-legendary/NR-FPitTavern-Music-L.xml" />
+    <Include File="items-legendary/NR-Gamble-Oyster-L.xml" />
     <Include File="items-legendary/NR-Necklaces-L.xml" />
     <Include File="items-legendary/NR-SandalsShoes-L.xml" />
     <Include File="items-legendary/NR-Soap-L.xml" />
