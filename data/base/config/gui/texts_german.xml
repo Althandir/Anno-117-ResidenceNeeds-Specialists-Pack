@@ -674,17 +674,17 @@
     <!-- Specialist NR-Gamble-Oyster-L -->
     <!-- Title -->
     <Text>
-      <Text>Ovidius, [Placeholder]</Text>
+      <Text>Ovidius, Gambling Oyster-Loving Poet</Text>
       <LineId>1600001455</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>[Placeholder] &#xD;&#xD;(Effect applies to: Patricians requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <Text>"Um zu Denken und neue Poesie zu schreiben, brauche ich Austern. Hmmmmmm...." &#xD;&#xD;(Effekt wirkt auf: Bewohner, die die entsprechenden Güter verbrauchen in Reichweite des Gebäudes.)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
       <LineId>1600001456</LineId>
     </Text> 
     <!-- Boosted Description -->
     <Text>
-      <Text>[Placeholder] &#xD;(20000 Knowledge on Island)</Text>
+      <Text>Ohne Bildung keine Poesie. &#xD;(20000 Knowledge on Island)</Text>
       <LineId>1600001457</LineId>
     </Text> 
     
