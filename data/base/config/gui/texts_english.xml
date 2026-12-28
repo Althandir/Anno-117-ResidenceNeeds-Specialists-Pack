@@ -671,6 +671,23 @@
       <LineId>1600001445</LineId>
     </Text> 
 
+    <!-- Specialist NR-Gamble-Oyster-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Ovidius, Gambling Oyster-Loving Poet</Text>
+      <LineId>1600001455</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"To think and get new muses for my poetry, I need oysters. Hmmmmmm...." &#xD;&#xD;(Effect applies to: Residences requiring the named goods in Range of the Building)&#xD;(Altdolphin-ResiNeeds-Pack)</Text>
+      <LineId>1600001456</LineId>
+    </Text> 
+    <!-- Boosted Description -->
+    <Text>
+      <Text>Without education there is no poetry. &#xD;(20000 Knowledge on Island)</Text>
+      <LineId>1600001457</LineId>
+    </Text> 
+    
   </ModOp>
 </ModOps>
 

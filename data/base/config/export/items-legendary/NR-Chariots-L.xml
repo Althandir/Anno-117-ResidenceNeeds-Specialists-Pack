@@ -118,7 +118,7 @@
             <NeedProvidedNeedAttributes>
               <ChangeNeedAttributesOf>
                 <Item>
-                  <ProvidedProduct>2163</ProvidedProduct> <!-- <GUID>2163</GUID> -->
+                  <ProvidedProduct>2163</ProvidedProduct> 
                 </Item>
               </ChangeNeedAttributesOf>
               <AdditionalNeedAttributes>
@@ -166,13 +166,13 @@
             <NeedProvidedNeedAttributes>
               <ChangeNeedAttributesOf>
                 <Item>
-                  <ProvidedProduct>2163</ProvidedProduct> <!-- <GUID>2163</GUID> -->
+                  <ProvidedProduct>2163</ProvidedProduct> 
                 </Item>
               </ChangeNeedAttributesOf>
               <AdditionalNeedAttributes>
                 <Prestige>
                   <AmountOrPercent>
-                    <Value>3</Value>
+                    <Value>4</Value>
                     <Percental>0</Percental>
                   </AmountOrPercent>
                 </Prestige>
